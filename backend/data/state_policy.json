@@ -1,0 +1,261 @@
+{
+  "state": "Virginia",
+  "summary_oneline": "Virginia hosts ~70% of US data center capacity. State legislature, SCC, and JLARC are actively reshaping the regulatory frame for the post-2024 build-out.",
+  "headline_stats": [
+    {
+      "metric": "VA data center permits, Jul 2024 – Jul 2025",
+      "value": "1,239",
+      "share": "80.4% of US total",
+      "source": "Shovels.ai (analysis of public permit records)",
+      "source_url": "https://www.shovels.ai/blog/virginia-data-center-permit-trends/",
+      "cross_check": "Baxtel inventory: 737 unique VA data center facilities listed as of 2026-05",
+      "cross_check_url": "https://baxtel.com/data-center/virginia",
+      "note": "Shovels counts permit applications (new builds + renovations + electrical/mechanical updates); Baxtel counts unique facilities. Both confirm VA dominance."
+    },
+    {
+      "metric": "Loudoun County permit share of VA total",
+      "value": "981 permits (89.67%)",
+      "source": "Shovels.ai",
+      "source_url": "https://www.shovels.ai/blog/virginia-data-center-permit-trends/"
+    },
+    {
+      "metric": "Sterling permits alone",
+      "value": "442 permits (35.67% of VA total)",
+      "source": "Shovels.ai",
+      "source_url": "https://www.shovels.ai/blog/virginia-data-center-permit-trends/"
+    },
+    {
+      "metric": "Total permit fees collected (Jul 2024 – Jul 2025)",
+      "value": "$1,599,186",
+      "source": "Shovels.ai",
+      "source_url": "https://www.shovels.ai/blog/virginia-data-center-permit-trends/"
+    },
+    {
+      "metric": "Peak month → trough month",
+      "value": "Oct 2024 188 permits → Jun 2025 91% decline",
+      "interpretation": "Post-ordinance-tightening signal; permit velocity collapses as counties impose restrictions",
+      "source": "Shovels.ai",
+      "source_url": "https://www.shovels.ai/blog/virginia-data-center-permit-trends/"
+    },
+    {
+      "metric": "Unique VA data center facilities (Baxtel inventory)",
+      "value": "737",
+      "interpretation": "Baxtel's catalog count of unique facilities, independent of Shovels' permit count. Hyperscope ingested 687 of these via regional aggregator pages.",
+      "source": "Baxtel",
+      "source_url": "https://baxtel.com/data-center/virginia"
+    },
+    {
+      "metric": "VA share of all known hyperscale data centers worldwide",
+      "value": "~35% (≈150 facilities)",
+      "source": "VEDP industry brief",
+      "source_url": "https://www.vedp.org/industry/data-centers"
+    }
+  ],
+  "items": [
+    {
+      "name": "JLARC 2024 Data Center Study",
+      "kind": "legislative report",
+      "date": "2024-12-09",
+      "summary": "Joint Legislative Audit and Review Commission's 134-page review of Virginia's data center industry: economic impact, energy + water demand, environmental footprint, local fiscal effects, and policy recommendations.",
+      "implications": [
+        "Confirmed data centers contribute roughly 38% of Loudoun and ~28% of Prince William general fund revenues.",
+        "Projected statewide energy demand from data centers will double by 2030, requiring 13+ GW of new generation.",
+        "Recommended state-level standards for water use, noise, and tax incentive transparency."
+      ],
+      "link": "https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf"
+    },
+    {
+      "name": "SCC GS-5 Large-Load Rate Class (Dominion 2025 Biennial Review)",
+      "kind": "regulatory order",
+      "case": "PUR-2025-00058",
+      "date": "2025-11-25",
+      "effective": "2027-01-01",
+      "summary": "Virginia State Corporation Commission Final Order in PUR-2025-00058 created a new 'GS-5' rate class for data centers and other customers >=25 MW. Designed to ensure data centers pay their own grid costs and minimize cost-shifting onto residential ratepayers.",
+      "implications": [
+        "14-year minimum service contract for new GS-5 customers contracting on/after Jan 1, 2027.",
+        "Data centers must pay >=85% of their contracted transmission + distribution demand each month regardless of actual usage.",
+        "Data centers must pay >=60% of their contracted generation demand.",
+        "Collateral obligation up to 60% of minimum charges for customers without sufficient credit.",
+        "SCC also ordered Dominion to submit alternative cost-allocation proposals + its interconnection process for SCC review.",
+        "SCC approved $565.7M (2026) + $209.9M (2027) base rate increase -- 23.7% / 51.2% lower than Dominion's $822M / $345M request -- typical residential customer pays +$11.24/mo in 2026 and +$2.36/mo in 2027."
+      ],
+      "link": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/scc-issues-order-on-dev-biennial-review-2025/scc-rules-in-dev-biennial-review-case.html",
+      "fact_sheet_link": "https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/scc-data-center-initiatives-02-2026.pdf"
+    },
+    {
+      "name": "Virginia General Assembly 2025-2026 sessions — data center bills",
+      "kind": "legislation",
+      "date": "2025-02 to 2026-04",
+      "summary": "Multiple bills addressing data-center siting authority, noise standards, environmental review thresholds, sales-tax-exemption transparency, and (2026) explicit rate-shifting from residential customers to data centers.",
+      "bills": [
+        {
+          "id": "SB-253 (2026)",
+          "title": "Lucas — shift more data-center costs onto data centers, reduce residential rates (-3.4% residential / +15.8% data center, ~-$5.50/mo residential)",
+          "sponsor": "Sen. L. Louise Lucas (D-Portsmouth)",
+          "status": "Passed GA; amended by Gov. Spanberger Apr 2026 (amendments criticized as weakening)",
+          "link": "https://lis.virginia.gov/bill-details/20261/SB253"
+        },
+        {
+          "id": "HB-1393 (2026)",
+          "title": "LeVere Bolling — companion to SB 253",
+          "sponsor": "Del. Destiny LeVere Bolling (D-Henrico)",
+          "status": "Passed GA; amended by Gov. Spanberger Apr 2026",
+          "link": "https://lis.virginia.gov/bill-details/20261/HB1393"
+        },
+        {
+          "id": "SB-1449 (2025)",
+          "title": "Data center noise + siting standards (Subramanyam)",
+          "status": "Passed Senate, carried over",
+          "link": "https://lis.virginia.gov/bill-details/20251/SB1449"
+        },
+        {
+          "id": "HB-2027 (2025)",
+          "title": "Data center sales tax exemption transparency report",
+          "status": "Signed by Governor",
+          "link": "https://lis.virginia.gov/bill-details/20251/HB2027"
+        },
+        {
+          "id": "HB-1601 (2025)",
+          "title": "Local data center siting authority for historic-resource counties",
+          "status": "Carried over",
+          "link": "https://lis.virginia.gov/bill-details/20251/HB1601"
+        }
+      ],
+      "link": "https://lis.virginia.gov"
+    },
+    {
+      "name": "Dominion Energy 2024 Integrated Resource Plan (IRP)",
+      "kind": "utility filing",
+      "date": "2024-10-15",
+      "summary": "Dominion's 15-year resource plan to SCC projects 13.5 GW of new capacity needed by 2039 driven primarily by data center load growth. Includes new natural gas peakers, offshore wind, and large-scale solar.",
+      "implications": [
+        "Confirms data centers are the dominant driver of new generation buildout.",
+        "Resource mix includes both fossil expansion and renewables — contested by environmental groups in SCC docket PUR-2024-00088."
+      ],
+      "link": "https://www.dominionenergy.com/about/our-company/irp"
+    },
+    {
+      "name": "DEQ Stationary Source Air Permit thresholds",
+      "kind": "regulatory rule",
+      "date": "2023-06-01",
+      "summary": "Virginia DEQ requires major Title V air permits for facilities exceeding 100 tons/yr of criteria pollutants. Data center backup generator fleets trigger this threshold at ~80-100 MW depending on tier of diesel emissions standards.",
+      "implications": [
+        "All large data center campuses (>80 MW) require Title V permitting and public comment.",
+        "Triggers federal monitoring + reporting obligations for SOx, NOx, particulate matter."
+      ],
+      "link": "https://law.lis.virginia.gov/admincode/title9/agency5/chapter80/"
+    }
+  ],
+  "energy_ratepayer_protection": {
+    "summary_oneline": "Layered protections that decide who pays for data-center grid build-out: SCC GS-5 rate class (eff. 2027), Dominion 14-yr/85%/60% minimum take, JLARC-bounded residential cost projections, AG Consumer Counsel intervention, 2026 SB 253 / HB 1393 rate-shift legislation.",
+    "items": [
+      {
+        "name": "JLARC: typical Dominion residential bill +$14 to +$37/mo by 2040 from data centers",
+        "kind": "legislative finding",
+        "date": "2024-12-09",
+        "summary": "JLARC Report 598 Table 4-2 projects a typical Dominion residential customer (1,000 kWh/mo) would see generation+transmission charges rise $14/mo under half-of-unconstrained-demand scenario and $33-$37/mo under unconstrained-demand scenario by 2040, in constant 2024 dollars (excludes distribution and inflation -- nominal will be higher).",
+        "implications": [
+          "Provides the authoritative dollar-magnitude estimate of residential ratepayer exposure to data-center cost growth.",
+          "Baseline is $90/mo for gen+trans charges (2023). Even the optimistic scenario is a ~16% real-dollar increase."
+        ],
+        "link": "https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf"
+      },
+      {
+        "name": "PJM 2025/26 capacity auction -- Dominion zone cleared at $444.26/MW-day",
+        "kind": "wholesale market signal",
+        "date": "2024-07-30",
+        "summary": "PJM Base Residual Auction cleared at $269.92/MW-day RTO-wide (an 833% jump from $28.92 the prior year), and the constrained Dominion zone cleared at $444.26/MW-day -- a $174.34/MW-day premium reflecting data-center concentration. Total cost-to-load rose from $2.2B to $14.7B in one year. Independent analyses attribute ~63% of the price increase to data-center demand.",
+        "implications": [
+          "Capacity-market costs flow into Dominion's retail rates. The DOM-zone premium is the most direct quantitative signal of data-center cost pressure on Virginia residential bills.",
+          "PJM's next auction (2026/27) is expected to clear higher still."
+        ],
+        "link": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2025-2026/2025-2026-base-residual-auction-report.pdf"
+      },
+      {
+        "name": "SCC GS-5 Rate Class -- data centers >=25 MW pay separate rates starting Jan 1, 2027",
+        "kind": "regulatory order",
+        "case": "PUR-2025-00058",
+        "date": "2025-11-25",
+        "effective": "2027-01-01",
+        "summary": "SCC's Nov 25 2025 Final Order creates a separate GS-5 rate class for data centers and other large loads >=25 MW. New GS-5 customers must (a) sign 14-year contracts, (b) pay >=85% of contracted T+D demand monthly regardless of usage, (c) pay >=60% of generation demand, (d) post collateral covering up to 60% of minimum charges.",
+        "implications": [
+          "Closes the 'walk away' loophole where speculative data centers triggered grid upgrades they later didn't pay for.",
+          "Pre-2016 customers exempted (legacy carve-out).",
+          "SCC also ordered Dominion to file alternative cost-allocation proposals and submit its interconnection process for review."
+        ],
+        "link": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/scc-issues-order-on-dev-biennial-review-2025/scc-rules-in-dev-biennial-review-case.html",
+        "fact_sheet_link": "https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/scc-data-center-initiatives-02-2026.pdf"
+      },
+      {
+        "name": "Virginia AG Office of Consumer Counsel -- statutory residential-ratepayer advocate",
+        "kind": "regulatory advocacy",
+        "date": "ongoing",
+        "summary": "Virginia AG's Division of Consumer Counsel intervenes on behalf of residential customers in every Dominion / Appalachian / co-op rate case. In PUR-2025-00058 Assistant AG Meade Browder argued 'growing upward pressure on electric rates in Virginia' requires the SCC to 'mitigate cost impacts and stranded cost risk associated with new high-load customers.' AG pressure helped reduce Dominion's 2026 rate ask 23.7% and 2027 ask 51.2%.",
+        "implications": [
+          "Citizens have a dedicated state-funded advocate in every rate proceeding -- not just industry counsel and Dominion.",
+          "Consumer Counsel filings are public and citable in PUR-2025-00058 docket."
+        ],
+        "link": "https://www.oag.state.va.us",
+        "case_coverage": "https://insideclimatenews.org/news/04092025/dominion-energy-tech-virginia-rate-case/"
+      },
+      {
+        "name": "2026 SB 253 / HB 1393 -- explicit residential rate cut, data-center rate hike",
+        "kind": "legislation",
+        "date": "2026-04",
+        "summary": "Sen. Lucas (SB 253) and Del. LeVere Bolling (HB 1393) bills authorize the SCC to direct that large-load customers (rather than residential) cover the cost of distributing power to data centers and Dominion's PJM capacity-auction obligations. Projected -3.4% residential / +15.8% data center -- typical residential bill drops ~$5.50/mo. Passed GA; Gov. Spanberger issued April 2026 amendments criticized as weakening but did not veto.",
+        "implications": [
+          "Most direct legislative reduction in residential rates tied specifically to data-center cost reallocation.",
+          "Layered on top of SCC GS-5 -- legislation and regulation work together rather than in opposition."
+        ],
+        "link": "https://lis.virginia.gov/bill-details/20261/SB253",
+        "companion_link": "https://lis.virginia.gov/bill-details/20261/HB1393",
+        "context_link": "https://virginiamercury.com/2026/02/10/bill-would-put-more-energy-costs-on-data-centers-slash-residential-customerss-rates/"
+      },
+      {
+        "name": "JLARC: retail-choice cost-shift could exceed $600M/yr (~$150/yr per residential bill)",
+        "kind": "legislative finding",
+        "date": "2024-12-09",
+        "summary": "JLARC Chapter 4 documents Dominion's own estimate that if all currently-eligible customers (data centers + others >=5 MW with low utility share, or >=90 MW) left for retail choice, the unrecoverable fixed-cost shift to remaining customers would exceed $600M annually -- about $150/yr per typical residential customer. JLARC recommends General Assembly impose an SCC-approved cap on retail-choice participation.",
+        "implications": [
+          "Even with GS-5 in place, retail-choice exit by data centers can transfer billions in fixed costs onto residential customers.",
+          "JLARC Policy Option recommends cap + 5-year exit notice + non-bypassable charges as protections."
+        ],
+        "link": "https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf"
+      },
+      {
+        "name": "SCC review of Appalachian Power + cooperative safeguards (pending)",
+        "kind": "regulatory action",
+        "date": "2025-2026",
+        "summary": "SCC is reviewing analogous large-load safeguards for Appalachian Power and Virginia electric cooperatives (NOVEC, Rappahannock, others). JLARC found 60% of data-center load growth lands in co-op territories -- co-op members face direct cost-shift risk that an unpaid data-center bill could even cause co-op insolvency.",
+        "implications": [
+          "Extends GS-5-style protection beyond Dominion's footprint.",
+          "JLARC Policy Option 2: amend Code of Virginia to allow co-ops to create for-profit subsidiaries to serve data centers >90 MW (firewall co-op members from data-center default risk)."
+        ],
+        "link": "https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/scc-data-center-initiatives-02-2026.pdf"
+      }
+    ]
+  },
+  "advocacy_orgs": [
+    {
+      "name": "Piedmont Environmental Council (PEC)",
+      "focus": "Northern VA land conservation, data-center growth tracking",
+      "url": "https://www.pecva.org/category/work/energy-work/data-centers/"
+    },
+    {
+      "name": "American Battlefield Trust",
+      "focus": "Battlefield preservation; PW Digital Gateway litigation",
+      "url": "https://www.battlefields.org/give/save-battlefields/save-virginia-battlefields-data-centers"
+    },
+    {
+      "name": "PW Conservation Alliance",
+      "focus": "Prince William County environmental advocacy",
+      "url": "https://www.pwconserve.org"
+    },
+    {
+      "name": "Coalition to Protect Prince William County",
+      "focus": "Local zoning + Comprehensive Plan advocacy",
+      "url": "https://protectpwc.org"
+    }
+  ],
+  "updated": "2026-05-17"
+}

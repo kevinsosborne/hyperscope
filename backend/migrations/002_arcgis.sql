@@ -1,0 +1,17 @@
+ALTER TABLE facilities ADD COLUMN is_inventory_only INTEGER DEFAULT 0;
+ALTER TABLE facilities ADD COLUMN arcgis_source TEXT;
+ALTER TABLE facilities ADD COLUMN arcgis_object_id TEXT;
+ALTER TABLE facilities ADD COLUMN building_status TEXT;
+ALTER TABLE facilities ADD COLUMN permit_status TEXT;
+ALTER TABLE facilities ADD COLUMN operational_status TEXT;
+ALTER TABLE facilities ADD COLUMN planned_gfa REAL;
+ALTER TABLE facilities ADD COLUMN approved_gfa REAL;
+ALTER TABLE facilities ADD COLUMN permitted_gfa REAL;
+ALTER TABLE facilities ADD COLUMN rea_taxed_gfa REAL;
+ALTER TABLE facilities ADD COLUMN gpin_parcel TEXT;
+ALTER TABLE facilities ADD COLUMN energov_case TEXT;
+ALTER TABLE facilities ADD COLUMN planning_case TEXT;
+ALTER TABLE facilities ADD COLUMN pec_jurisdiction TEXT;
+ALTER TABLE facilities ADD COLUMN arcgis_update_date TEXT;
+CREATE INDEX IF NOT EXISTS idx_facilities_arcgis ON facilities(arcgis_source, arcgis_object_id);
+CREATE INDEX IF NOT EXISTS idx_facilities_inventory ON facilities(is_inventory_only);

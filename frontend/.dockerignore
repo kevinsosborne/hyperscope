@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.env.local
+.env.*.local
+*.log
+.vercel
+.vscode
+.idea
+README.md
+CLAUDE.md
+AGENTS.md

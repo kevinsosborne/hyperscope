@@ -1,0 +1,83 @@
+# =============================================================================
+# SECRETS — never commit these. .env.example is the only env file in git.
+# =============================================================================
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/.env.local.example
+**/gcp-service-account*.json
+**/service-account*.json
+**/credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+client_secret*.json
+
+# =============================================================================
+# Node / Next.js
+# =============================================================================
+node_modules/
+.next/
+.vercel/
+out/
+*.tsbuildinfo
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# =============================================================================
+# Data — exclude bulk/cached artifacts; ship lightweight JSON ledgers
+# =============================================================================
+backend/data/atlas.sqlite-journal
+backend/data/cache/
+backend/data/seed_pdfs/*.pdf
+!backend/data/seed_pdfs/.gitkeep
+backend/data/transcripts/
+
+# Logs
+*.log
+backend/data/*.log
+
+# Local-only diagnostic dumps
+*.b64
+_*.b64
+*.bin.tmp
+
+# =============================================================================
+# IDE / editor
+# =============================================================================
+.vscode/
+.idea/
+.antigravity/
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# Vendored reference repos (cloned upstream, not part of project source)
+# =============================================================================
+vendor/
+
+# =============================================================================
+# OS
+# =============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini

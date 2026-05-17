@@ -1,0 +1,16 @@
+# gcloud builds submit ignores. Mirrors .dockerignore intent rather than
+# inheriting .gitignore's broad `.env*` exclude — Next.js needs .env.production
+# present at build time so NEXT_PUBLIC_* values inline into the bundle.
+node_modules
+.next
+.git
+.gitignore
+.env.local
+.env.*.local
+*.log
+.vercel
+.vscode
+.idea
+README.md
+CLAUDE.md
+AGENTS.md

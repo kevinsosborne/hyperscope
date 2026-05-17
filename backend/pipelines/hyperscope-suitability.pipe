@@ -1,0 +1,102 @@
+{
+  "components": [
+    {
+      "id": "webhook_1",
+      "provider": "webhook",
+      "config": {
+        "hideForm": true,
+        "mode": "Source",
+        "parameters": {},
+        "type": "webhook",
+        "description": "Triggered with {lat, lng} when user clicks empty land on the Hyperscope map."
+      },
+      "ui": { "position": { "x": 20, "y": 200 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "agent_suitability",
+      "provider": "agent_rocketride",
+      "config": {
+        "instructions": [
+          "You are the Suitability Analyst. Given a point (lat, lng) on the map, produce a 4-6 sentence scenario-planning narrative describing the likely community + infrastructure response if a hypothetical 100 MW data center were proposed at that location.",
+          "Use tools to gather: (1) county via reverse geocode, (2) nearest substation + transmission line distance from EIA infrastructure data, (3) parcel zoning from the county GIS API, (4) the county's historical concern profile aggregated from existing facilities in the Hyperscope atlas.",
+          "Assign hospitality color (green / yellow / red) based on the intersection of: zoning compatibility, transmission proximity, water availability, and historical community sentiment. Cite each input. Not a recommendation — scenario planning."
+        ],
+        "max_waves": 6,
+        "parameters": {}
+      },
+      "input": [{ "lane": "questions", "from": "webhook_1" }],
+      "ui": { "position": { "x": 280, "y": 200 }, "measured": { "width": 180, "height": 86 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "llm_anthropic_sonnet",
+      "provider": "llm_anthropic",
+      "config": {
+        "profile": "claude",
+        "claude": { "apikey": "${ROCKETRIDE_ANTHROPIC_KEY}", "model": "claude-sonnet-4-6" },
+        "parameters": {}
+      },
+      "control": [{ "classType": "llm", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 130, "y": 400 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "memory_suitability",
+      "provider": "memory_internal",
+      "config": { "type": "memory_internal" },
+      "control": [{ "classType": "memory", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 320, "y": 400 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_reverse_geocode",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "Reverse geocode (lat, lng) -> county. Endpoint: Nominatim or Census Geocoder."
+      },
+      "control": [{ "classType": "tool", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 510, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_infra_lookup",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "EIA HIFLD substations + transmission proximity. Endpoint: EIA OpenData API."
+      },
+      "control": [{ "classType": "tool", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 700, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_zoning",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "County GIS parcel zoning lookup. Endpoint: county ArcGIS REST API."
+      },
+      "control": [{ "classType": "tool", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 890, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_concern_profile",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "Hyperscope atlas API: aggregated concern profile for the named county across all existing facilities."
+      },
+      "control": [{ "classType": "tool", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 1080, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "response_narrative",
+      "provider": "response",
+      "config": {
+        "laneName": "answers",
+        "description": "Suitability narrative + hospitality color + cited inputs."
+      },
+      "input": [{ "lane": "answers", "from": "agent_suitability" }],
+      "ui": { "position": { "x": 1280, "y": 200 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    }
+  ],
+  "project_id": "hyperscope-suitability-2026",
+  "viewport": { "x": 0, "y": 0, "zoom": 0.8 },
+  "version": 1
+}

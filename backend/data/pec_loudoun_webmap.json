@@ -1,0 +1,3213 @@
+{
+  "operationalLayers": [
+    {
+      "id": "18c20e900bf-layer-106",
+      "showLegend": false,
+      "opacity": 0.84,
+      "disablePopup": true,
+      "title": "US State Boundaries",
+      "url": "https://services.arcgis.com/ue9rwulIoeLEI9bj/arcgis/rest/services/US_StateBoundaries/FeatureServer/0",
+      "itemId": "1612d351695b467eba75fdf82c10884f",
+      "layerType": "ArcGISFeatureLayer",
+      "featureEffect": null,
+      "layerDefinition": {
+        "definitionExpression": "NAME <> 'Virginia'",
+        "fieldConfigurations": [
+          {
+            "name": "OBJECTID",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "ORDER_ADM",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "DAY_ADM",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "YEAR_ADM",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "POP",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "SQ_MILES",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "PRIM_MILES",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape_Leng",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "visualVariables": [
+              {
+                "type": "sizeInfo",
+                "valueExpression": "$view.scale",
+                "stops": [
+                  {
+                    "size": 0.75,
+                    "value": 12572997
+                  },
+                  {
+                    "size": 0.375,
+                    "value": 39290616
+                  },
+                  {
+                    "size": 0.1875,
+                    "value": 157162464
+                  },
+                  {
+                    "size": 0,
+                    "value": 314324928
+                  }
+                ],
+                "target": "outline"
+              }
+            ],
+            "symbol": {
+              "type": "esriSFS",
+              "color": [
+                255,
+                255,
+                255,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  255,
+                  64
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "description": "",
+            "fieldInfos": [
+              {
+                "fieldName": "FID",
+                "isEditable": false,
+                "label": "FID",
+                "visible": true
+              },
+              {
+                "fieldName": "OBJECTID",
+                "isEditable": true,
+                "label": "OBJECTID",
+                "visible": true
+              },
+              {
+                "fieldName": "NAME",
+                "isEditable": true,
+                "label": "NAME",
+                "visible": true
+              },
+              {
+                "fieldName": "STATE_ABBR",
+                "isEditable": true,
+                "label": "STATE_ABBR",
+                "visible": true
+              },
+              {
+                "fieldName": "STATE_FIPS",
+                "isEditable": true,
+                "label": "STATE_FIPS",
+                "visible": true
+              },
+              {
+                "fieldName": "ORDER_ADM",
+                "isEditable": true,
+                "label": "ORDER_ADM",
+                "visible": true
+              },
+              {
+                "fieldName": "MONTH_ADM",
+                "isEditable": true,
+                "label": "MONTH_ADM",
+                "visible": true
+              },
+              {
+                "fieldName": "DAY_ADM",
+                "isEditable": true,
+                "label": "DAY_ADM",
+                "visible": true
+              },
+              {
+                "fieldName": "YEAR_ADM",
+                "isEditable": true,
+                "label": "YEAR_ADM",
+                "visible": true
+              },
+              {
+                "fieldName": "TYPE",
+                "isEditable": true,
+                "label": "TYPE",
+                "visible": true
+              },
+              {
+                "fieldName": "POP",
+                "isEditable": true,
+                "label": "POP",
+                "visible": true
+              },
+              {
+                "fieldName": "SQ_MILES",
+                "isEditable": true,
+                "label": "SQ_MILES",
+                "visible": true
+              },
+              {
+                "fieldName": "PRIM_MILES",
+                "isEditable": true,
+                "label": "PRIM_MILES",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape_Leng",
+                "isEditable": true,
+                "label": "Shape_Leng",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Area",
+                "isEditable": false,
+                "label": "Shape__Area",
+                "visible": true
+              },
+              {
+                "fieldName": "Shape__Length",
+                "isEditable": false,
+                "label": "Shape__Length",
+                "visible": true
+              }
+            ],
+            "title": ""
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "FID",
+            "isEditable": false,
+            "label": "FID",
+            "visible": true
+          },
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": true,
+            "label": "OBJECTID",
+            "visible": true
+          },
+          {
+            "fieldName": "NAME",
+            "isEditable": true,
+            "label": "NAME",
+            "visible": true
+          },
+          {
+            "fieldName": "STATE_ABBR",
+            "isEditable": true,
+            "label": "STATE_ABBR",
+            "visible": true
+          },
+          {
+            "fieldName": "STATE_FIPS",
+            "isEditable": true,
+            "label": "STATE_FIPS",
+            "visible": true
+          },
+          {
+            "fieldName": "ORDER_ADM",
+            "isEditable": true,
+            "label": "ORDER_ADM",
+            "visible": true
+          },
+          {
+            "fieldName": "MONTH_ADM",
+            "isEditable": true,
+            "label": "MONTH_ADM",
+            "visible": true
+          },
+          {
+            "fieldName": "DAY_ADM",
+            "isEditable": true,
+            "label": "DAY_ADM",
+            "visible": true
+          },
+          {
+            "fieldName": "YEAR_ADM",
+            "isEditable": true,
+            "label": "YEAR_ADM",
+            "visible": true
+          },
+          {
+            "fieldName": "TYPE",
+            "isEditable": true,
+            "label": "TYPE",
+            "visible": true
+          },
+          {
+            "fieldName": "POP",
+            "isEditable": true,
+            "label": "POP",
+            "visible": true
+          },
+          {
+            "fieldName": "SQ_MILES",
+            "isEditable": true,
+            "label": "SQ_MILES",
+            "visible": true
+          },
+          {
+            "fieldName": "PRIM_MILES",
+            "isEditable": true,
+            "label": "PRIM_MILES",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Leng",
+            "isEditable": true,
+            "label": "Shape_Leng",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape__Area",
+            "isEditable": false,
+            "label": "Shape__Area",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape__Length",
+            "isEditable": false,
+            "label": "Shape__Length",
+            "visible": true
+          }
+        ],
+        "title": "{NAME}"
+      }
+    },
+    {
+      "id": "19bdc51e8f8-layer-17",
+      "title": "Protected Areas (PAD-US)",
+      "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Protection_Mechanism_Category_PADUS/FeatureServer/0",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "authoringInfo": {
+              "colorRamp": {
+                "type": "multipart",
+                "colorRamps": [
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      142,
+                      212,
+                      156,
+                      255
+                    ],
+                    "toColor": [
+                      142,
+                      212,
+                      156,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      133,
+                      101,
+                      247,
+                      255
+                    ],
+                    "toColor": [
+                      133,
+                      101,
+                      247,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      250,
+                      87,
+                      128,
+                      255
+                    ],
+                    "toColor": [
+                      250,
+                      87,
+                      128,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      64,
+                      98,
+                      133,
+                      255
+                    ],
+                    "toColor": [
+                      64,
+                      98,
+                      133,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      219,
+                      161,
+                      114,
+                      255
+                    ],
+                    "toColor": [
+                      219,
+                      161,
+                      114,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      181,
+                      109,
+                      177,
+                      255
+                    ],
+                    "toColor": [
+                      181,
+                      109,
+                      177,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      234,
+                      250,
+                      115,
+                      255
+                    ],
+                    "toColor": [
+                      234,
+                      250,
+                      115,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      87,
+                      208,
+                      235,
+                      255
+                    ],
+                    "toColor": [
+                      87,
+                      208,
+                      235,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      120,
+                      247,
+                      94,
+                      255
+                    ],
+                    "toColor": [
+                      120,
+                      247,
+                      94,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      133,
+                      76,
+                      69,
+                      255
+                    ],
+                    "toColor": [
+                      133,
+                      76,
+                      69,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      233,
+                      104,
+                      242,
+                      255
+                    ],
+                    "toColor": [
+                      233,
+                      104,
+                      242,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      74,
+                      51,
+                      143,
+                      255
+                    ],
+                    "toColor": [
+                      74,
+                      51,
+                      143,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      132,
+                      153,
+                      64,
+                      255
+                    ],
+                    "toColor": [
+                      132,
+                      153,
+                      64,
+                      255
+                    ]
+                  }
+                ]
+              }
+            },
+            "type": "uniqueValue",
+            "field1": "Category",
+            "fieldDelimiter": ",",
+            "uniqueValueGroups": [
+              {
+                "heading": "Category",
+                "classes": [
+                  {
+                    "description": "Fee",
+                    "label": "Fee",
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        180,
+                        215,
+                        158,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "width": 0.998,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    },
+                    "values": [
+                      [
+                        "Fee"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Designation",
+                    "label": "Designation",
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        128,
+                        197,
+                        53,
+                        255
+                      ],
+                      "style": "esriSFSSolid"
+                    },
+                    "values": [
+                      [
+                        "Designation"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Easement",
+                    "label": "Easement",
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        104,
+                        138,
+                        67,
+                        255
+                      ],
+                      "outline": {
+                        "type": "esriSLS",
+                        "color": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "width": 0.998,
+                        "style": "esriSLSSolid"
+                      },
+                      "style": "esriSFSSolid"
+                    },
+                    "values": [
+                      [
+                        "Easement"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Marine Area",
+                    "label": "Marine Area",
+                    "symbol": {
+                      "type": "esriSFS",
+                      "color": [
+                        0,
+                        153,
+                        153,
+                        255
+                      ],
+                      "style": "esriSFSSolid"
+                    },
+                    "values": [
+                      [
+                        "Marine"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "description": "Fee",
+                "label": "Fee",
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    180,
+                    215,
+                    158,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "width": 0.998,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                },
+                "value": "Fee"
+              },
+              {
+                "description": "Designation",
+                "label": "Designation",
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    128,
+                    197,
+                    53,
+                    255
+                  ],
+                  "style": "esriSFSSolid"
+                },
+                "value": "Designation"
+              },
+              {
+                "description": "Easement",
+                "label": "Easement",
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    104,
+                    138,
+                    67,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "width": 0.998,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                },
+                "value": "Easement"
+              },
+              {
+                "description": "Marine Area",
+                "label": "Marine Area",
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    0,
+                    153,
+                    153,
+                    255
+                  ],
+                  "style": "esriSFSSolid"
+                },
+                "value": "Marine"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "18c22183b8e-layer-10",
+      "title": "Existing Electric Transmission Lines",
+      "url": "https://services3.arcgis.com/mTaShYKffyWc5uRb/arcgis/rest/services/Initial_Transmission_Line_Proposals_to_Serve_Data_Center_Load_Growth_2_WFL1/FeatureServer/2",
+      "visibility": false,
+      "itemId": "3a852991df904ba7a72e36222753b2b5",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "featureReduction": null,
+        "fieldConfigurations": [
+          {
+            "name": "VOLTAGE",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSLS",
+              "color": [
+                255,
+                163,
+                163,
+                255
+              ],
+              "width": 0.75,
+              "style": "esriSLSSolid"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "1915bf35331-layer-9",
+      "opacity": 0.5,
+      "title": "Virginia Electric Providers",
+      "url": "https://services3.arcgis.com/mTaShYKffyWc5uRb/arcgis/rest/services/Virginia_Electric_Providers/FeatureServer/21",
+      "visibility": false,
+      "itemId": "672cc15e25f744dfacd04e98e81ccbdc",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "color",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          }
+        ]
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "never"
+                },
+                "fieldName": "FID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": false,
+                "label": "FID",
+                "visible": true
+              },
+              {
+                "fieldName": "Provider",
+                "isEditable": true,
+                "label": "Provider",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "color",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "color",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "Shape__Area",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "Shape__Area",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "Shape__Length",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": false,
+                "label": "Shape__Length",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "expressionInfos": [],
+        "fieldInfos": [
+          {
+            "fieldName": "FID",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "FID",
+            "visible": true
+          },
+          {
+            "fieldName": "Provider",
+            "isEditable": true,
+            "label": "Provider",
+            "visible": true
+          },
+          {
+            "fieldName": "color",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": true,
+            "label": "color",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape__Area",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": false,
+            "label": "Shape__Area",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape__Length",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": false,
+            "label": "Shape__Length",
+            "visible": true
+          }
+        ],
+        "title": "{Provider}"
+      }
+    },
+    {
+      "id": "19bdc400dc4-layer-15",
+      "title": "Communities of Color",
+      "url": "https://apps.deq.virginia.gov/arcgis/rest/services/public/VA_Environmental_Justice_Communities/MapServer/1",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "ALAND",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "AWATER",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "COC01",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "PctPOC",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "PctPrimarily",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape_Area",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape_Length",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          }
+        ]
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          },
+          {
+            "type": "attachments",
+            "displayType": "auto"
+          }
+        ],
+        "showAttachments": true,
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "ALAND",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Area Land (m\u00b2)",
+            "visible": true
+          },
+          {
+            "fieldName": "AWATER",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Area Water (m\u00b2)",
+            "visible": true
+          },
+          {
+            "fieldName": "COC01",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "Community of Color 0/1",
+            "visible": true
+          },
+          {
+            "fieldName": "COCYN",
+            "isEditable": true,
+            "label": "Community of Color Y/N",
+            "visible": true
+          },
+          {
+            "fieldName": "COUNTYFP",
+            "isEditable": true,
+            "label": "County FIPS",
+            "visible": true
+          },
+          {
+            "fieldName": "COUNTYNAME",
+            "isEditable": true,
+            "label": "County Name",
+            "visible": true
+          },
+          {
+            "fieldName": "GEOID",
+            "isEditable": true,
+            "label": "GEOID",
+            "visible": true
+          },
+          {
+            "fieldName": "PctPOC",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Percent Population of Color",
+            "visible": true
+          },
+          {
+            "fieldName": "PctPrimarily",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Percent Primarily",
+            "visible": true
+          },
+          {
+            "fieldName": "Primarily",
+            "isEditable": true,
+            "label": "Primarily",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Area",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Length",
+            "visible": true
+          },
+          {
+            "fieldName": "StatusType",
+            "isEditable": true,
+            "label": "Status Type",
+            "visible": true
+          }
+        ],
+        "title": "VA Environmental Justice Communities - Communities of Color: {COUNTYNAME}"
+      }
+    },
+    {
+      "id": "19bdc419f68-layer-16",
+      "title": "Low Income Communities",
+      "url": "https://apps.deq.virginia.gov/arcgis/rest/services/public/VA_Environmental_Justice_Communities/MapServer/2",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "ALAND",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "AWATER",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "PctPopLI",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape_Area",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape_Length",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          }
+        ]
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          },
+          {
+            "type": "attachments",
+            "displayType": "auto"
+          }
+        ],
+        "showAttachments": true,
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "ALAND",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Area Land (m\u00b2)",
+            "visible": true
+          },
+          {
+            "fieldName": "AWATER",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Area Water (m\u00b2)",
+            "visible": true
+          },
+          {
+            "fieldName": "COUNTYFP",
+            "isEditable": true,
+            "label": "County FIPS",
+            "visible": true
+          },
+          {
+            "fieldName": "COUNTYNAME",
+            "isEditable": true,
+            "label": "County Name",
+            "visible": true
+          },
+          {
+            "fieldName": "GEOID",
+            "isEditable": true,
+            "label": "GEOID",
+            "visible": true
+          },
+          {
+            "fieldName": "Threshold",
+            "isEditable": true,
+            "label": "Low Income Threshold Type",
+            "visible": true
+          },
+          {
+            "fieldName": "PctPopLI",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Percent Popluation Low Income",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Area",
+            "visible": true
+          },
+          {
+            "fieldName": "Shape_Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape_Length",
+            "visible": true
+          }
+        ],
+        "title": "VA Environmental Justice Communities - Low Income Communities: {COUNTYNAME}"
+      }
+    },
+    {
+      "id": "19bbdfa4803-layer-11",
+      "title": "Virginia House of Delegates Districts",
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/State_Legislative_Districts_Lower_Houses_v1/FeatureServer/0",
+      "visibility": false,
+      "itemId": "bdbc35d6475a4756b9e2ccb0d8a11492",
+      "layerType": "ArcGISFeatureLayer",
+      "featureEffect": null,
+      "layerDefinition": {
+        "definitionExpression": "STATE = '51'",
+        "fieldConfigurations": [
+          {
+            "name": "HU100",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "POP100",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "color": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  66,
+                  100,
+                  135,
+                  191
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "19bbdfa3057-layer-10",
+      "title": "Virginia Senate Districts",
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/State_Legislative_Districts_Upper_Houses_v1/FeatureServer/0",
+      "visibility": false,
+      "itemId": "b7bfba3635034efba353e46c9e8bbae4",
+      "layerType": "ArcGISFeatureLayer",
+      "featureEffect": null,
+      "layerDefinition": {
+        "definitionExpression": "STATE = '51'",
+        "fieldConfigurations": [
+          {
+            "name": "HU100",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "POP100",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "color": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  26,
+                  60,
+                  97,
+                  255
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "19bbe0fc29a-layer-13",
+      "title": "Watershed Boundary Dataset HUC 10s",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Watershed_Boundary_Dataset_HUC_10s/FeatureServer/0",
+      "visibility": false,
+      "itemId": "42f868d269784624b0a2df9757c34abb",
+      "layerType": "ArcGISFeatureLayer",
+      "featureEffect": null,
+      "layerDefinition": {
+        "definitionExpression": "(states = 'VA') OR (states = 'VA,WV') OR (states = 'NC,VA') OR (states = 'MD,VA') OR (states = 'TN,VA') OR (states = 'KY,VA') OR (states = 'DC,MD,VA') OR (states = 'KY,TN,VA') OR (states = 'MD,VA,WV') OR (states = 'NC,TN,VA') OR (states = 'DE,MD,NJ,VA') OR (states = 'KY,VA,WV')",
+        "fieldConfigurations": [
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "areaacres",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "areasqkm",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Round",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 1.13,
+                    "color": [
+                      79,
+                      129,
+                      161,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "CIMSolidFill",
+                    "enable": true,
+                    "color": [
+                      159,
+                      111,
+                      84,
+                      0
+                    ]
+                  }
+                ],
+                "angleAlignment": "Map"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "19bbe0f8bcc-layer-12",
+      "title": "Watershed Boundary Dataset HUC 8s",
+      "url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Watershed_Boundary_Dataset_HUC_8s/FeatureServer/0",
+      "visibility": false,
+      "itemId": "5bbefdcd2511472ea9abd0afedb85c7e",
+      "layerType": "ArcGISFeatureLayer",
+      "featureEffect": null,
+      "layerDefinition": {
+        "featureReduction": null,
+        "definitionExpression": "(states = 'DC,MD,VA,WV') OR (states = 'VA') OR (states = 'NC,VA') OR (states = 'VA,WV') OR (states = 'MD,VA') OR (states = 'DE,MD,VA') OR (states = 'KY,TN,VA') OR (states = 'KY,VA,WV') OR (states = 'MD,PA,VA,WV') OR (states = 'NC,TN,VA') OR (states = 'DC,MD,VA') OR (states = 'DE,MD,NJ,VA') OR (states = 'KY,VA') OR (states = 'TN,VA,WV') OR (states = 'TX')",
+        "fieldConfigurations": [
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "areaacres",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "areasqkm",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Round",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 1.24,
+                    "color": [
+                      26,
+                      81,
+                      115,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "CIMSolidFill",
+                    "enable": true,
+                    "color": [
+                      140,
+                      93,
+                      81,
+                      0
+                    ]
+                  }
+                ],
+                "angleAlignment": "Map"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "18ecdeeda93-layer-10",
+      "title": "Data Centers Virginia",
+      "url": "https://services3.arcgis.com/mTaShYKffyWc5uRb/arcgis/rest/services/Data_Centers_Virginia/FeatureServer/19",
+      "visibility": true,
+      "itemId": "491cad2d300f4c659365e39842680a2f",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "Acres",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "MW_reported",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Long",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Date_Updated",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short"
+            }
+          },
+          {
+            "name": "Lat1",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "authoringInfo": {
+              "colorRamp": {
+                "type": "multipart",
+                "colorRamps": [
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      192,
+                      220,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      192,
+                      220,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      184,
+                      252,
+                      182,
+                      255
+                    ],
+                    "toColor": [
+                      184,
+                      252,
+                      182,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      194,
+                      243,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      194,
+                      243,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      231,
+                      184,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      231,
+                      184,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      190,
+                      179,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      190,
+                      179,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      215,
+                      252,
+                      218,
+                      255
+                    ],
+                    "toColor": [
+                      215,
+                      252,
+                      218,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      223,
+                      215,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      223,
+                      215,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      249,
+                      182,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      249,
+                      182,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      216,
+                      210,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      216,
+                      210,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      233,
+                      252,
+                      179,
+                      255
+                    ],
+                    "toColor": [
+                      233,
+                      252,
+                      179,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      252,
+                      182,
+                      183,
+                      255
+                    ],
+                    "toColor": [
+                      252,
+                      182,
+                      183,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      182,
+                      201,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      182,
+                      201,
+                      252,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "algorithmic",
+                    "algorithm": "esriCIELabAlgorithm",
+                    "fromColor": [
+                      234,
+                      197,
+                      252,
+                      255
+                    ],
+                    "toColor": [
+                      234,
+                      197,
+                      252,
+                      255
+                    ]
+                  }
+                ]
+              }
+            },
+            "type": "uniqueValue",
+            "field1": "Build_Status",
+            "fieldDelimiter": ",",
+            "uniqueValueGroups": [
+              {
+                "heading": "Build Status",
+                "classes": [
+                  {
+                    "description": "Existing",
+                    "label": "Known Existing Data Centers",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMPointSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMVectorMarker",
+                            "enable": true,
+                            "anchorPoint": {
+                              "x": 0,
+                              "y": 0,
+                              "z": 0
+                            },
+                            "anchorPointUnits": "Relative",
+                            "dominantSizeAxis3D": "Y",
+                            "size": 10,
+                            "billboardMode3D": "FaceNearPlane",
+                            "frame": {
+                              "xmin": -5,
+                              "ymin": -5,
+                              "xmax": 5,
+                              "ymax": 5
+                            },
+                            "markerGraphics": [
+                              {
+                                "type": "CIMMarkerGraphic",
+                                "geometry": {
+                                  "rings": [
+                                    [
+                                      [
+                                        0,
+                                        5
+                                      ],
+                                      [
+                                        0.87,
+                                        4.92
+                                      ],
+                                      [
+                                        1.71,
+                                        4.7
+                                      ],
+                                      [
+                                        2.5,
+                                        4.33
+                                      ],
+                                      [
+                                        3.21,
+                                        3.83
+                                      ],
+                                      [
+                                        3.83,
+                                        3.21
+                                      ],
+                                      [
+                                        4.33,
+                                        2.5
+                                      ],
+                                      [
+                                        4.7,
+                                        1.71
+                                      ],
+                                      [
+                                        4.92,
+                                        0.87
+                                      ],
+                                      [
+                                        5,
+                                        0
+                                      ],
+                                      [
+                                        4.92,
+                                        -0.87
+                                      ],
+                                      [
+                                        4.7,
+                                        -1.71
+                                      ],
+                                      [
+                                        4.33,
+                                        -2.5
+                                      ],
+                                      [
+                                        3.83,
+                                        -3.21
+                                      ],
+                                      [
+                                        3.21,
+                                        -3.83
+                                      ],
+                                      [
+                                        2.5,
+                                        -4.33
+                                      ],
+                                      [
+                                        1.71,
+                                        -4.7
+                                      ],
+                                      [
+                                        0.87,
+                                        -4.92
+                                      ],
+                                      [
+                                        0,
+                                        -5
+                                      ],
+                                      [
+                                        -0.87,
+                                        -4.92
+                                      ],
+                                      [
+                                        -1.71,
+                                        -4.7
+                                      ],
+                                      [
+                                        -2.5,
+                                        -4.33
+                                      ],
+                                      [
+                                        -3.21,
+                                        -3.83
+                                      ],
+                                      [
+                                        -3.83,
+                                        -3.21
+                                      ],
+                                      [
+                                        -4.33,
+                                        -2.5
+                                      ],
+                                      [
+                                        -4.7,
+                                        -1.71
+                                      ],
+                                      [
+                                        -4.92,
+                                        -0.87
+                                      ],
+                                      [
+                                        -5,
+                                        0
+                                      ],
+                                      [
+                                        -4.92,
+                                        0.87
+                                      ],
+                                      [
+                                        -4.7,
+                                        1.71
+                                      ],
+                                      [
+                                        -4.33,
+                                        2.5
+                                      ],
+                                      [
+                                        -3.83,
+                                        3.21
+                                      ],
+                                      [
+                                        -3.21,
+                                        3.83
+                                      ],
+                                      [
+                                        -2.5,
+                                        4.33
+                                      ],
+                                      [
+                                        -1.71,
+                                        4.7
+                                      ],
+                                      [
+                                        -0.87,
+                                        4.92
+                                      ],
+                                      [
+                                        0,
+                                        5
+                                      ]
+                                    ]
+                                  ]
+                                },
+                                "symbol": {
+                                  "type": "CIMPolygonSymbol",
+                                  "symbolLayers": [
+                                    {
+                                      "type": "CIMSolidStroke",
+                                      "enable": true,
+                                      "capStyle": "Round",
+                                      "joinStyle": "Round",
+                                      "lineStyle3D": "Strip",
+                                      "miterLimit": 10,
+                                      "width": 0.6,
+                                      "height3D": 1,
+                                      "anchor3D": "Center",
+                                      "color": [
+                                        255,
+                                        255,
+                                        255,
+                                        255
+                                      ]
+                                    },
+                                    {
+                                      "type": "CIMSolidFill",
+                                      "enable": true,
+                                      "color": [
+                                        255,
+                                        127,
+                                        127,
+                                        255
+                                      ]
+                                    }
+                                  ],
+                                  "angleAlignment": "Map"
+                                }
+                              }
+                            ],
+                            "scaleSymbolsProportionally": true,
+                            "respectFrame": true
+                          }
+                        ],
+                        "haloSize": 1,
+                        "scaleX": 1,
+                        "angleAlignment": "Display"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Existing"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Proposed",
+                    "label": "Proposed Data Centers",
+                    "symbol": {
+                      "type": "CIMSymbolReference",
+                      "symbol": {
+                        "type": "CIMPointSymbol",
+                        "symbolLayers": [
+                          {
+                            "type": "CIMVectorMarker",
+                            "enable": true,
+                            "anchorPoint": {
+                              "x": 0,
+                              "y": 0,
+                              "z": 0
+                            },
+                            "anchorPointUnits": "Relative",
+                            "dominantSizeAxis3D": "Y",
+                            "size": 10,
+                            "billboardMode3D": "FaceNearPlane",
+                            "frame": {
+                              "xmin": -5,
+                              "ymin": -5,
+                              "xmax": 5,
+                              "ymax": 5
+                            },
+                            "markerGraphics": [
+                              {
+                                "type": "CIMMarkerGraphic",
+                                "geometry": {
+                                  "rings": [
+                                    [
+                                      [
+                                        0,
+                                        5
+                                      ],
+                                      [
+                                        0.87,
+                                        4.92
+                                      ],
+                                      [
+                                        1.71,
+                                        4.7
+                                      ],
+                                      [
+                                        2.5,
+                                        4.33
+                                      ],
+                                      [
+                                        3.21,
+                                        3.83
+                                      ],
+                                      [
+                                        3.83,
+                                        3.21
+                                      ],
+                                      [
+                                        4.33,
+                                        2.5
+                                      ],
+                                      [
+                                        4.7,
+                                        1.71
+                                      ],
+                                      [
+                                        4.92,
+                                        0.87
+                                      ],
+                                      [
+                                        5,
+                                        0
+                                      ],
+                                      [
+                                        4.92,
+                                        -0.87
+                                      ],
+                                      [
+                                        4.7,
+                                        -1.71
+                                      ],
+                                      [
+                                        4.33,
+                                        -2.5
+                                      ],
+                                      [
+                                        3.83,
+                                        -3.21
+                                      ],
+                                      [
+                                        3.21,
+                                        -3.83
+                                      ],
+                                      [
+                                        2.5,
+                                        -4.33
+                                      ],
+                                      [
+                                        1.71,
+                                        -4.7
+                                      ],
+                                      [
+                                        0.87,
+                                        -4.92
+                                      ],
+                                      [
+                                        0,
+                                        -5
+                                      ],
+                                      [
+                                        -0.87,
+                                        -4.92
+                                      ],
+                                      [
+                                        -1.71,
+                                        -4.7
+                                      ],
+                                      [
+                                        -2.5,
+                                        -4.33
+                                      ],
+                                      [
+                                        -3.21,
+                                        -3.83
+                                      ],
+                                      [
+                                        -3.83,
+                                        -3.21
+                                      ],
+                                      [
+                                        -4.33,
+                                        -2.5
+                                      ],
+                                      [
+                                        -4.7,
+                                        -1.71
+                                      ],
+                                      [
+                                        -4.92,
+                                        -0.87
+                                      ],
+                                      [
+                                        -5,
+                                        0
+                                      ],
+                                      [
+                                        -4.92,
+                                        0.87
+                                      ],
+                                      [
+                                        -4.7,
+                                        1.71
+                                      ],
+                                      [
+                                        -4.33,
+                                        2.5
+                                      ],
+                                      [
+                                        -3.83,
+                                        3.21
+                                      ],
+                                      [
+                                        -3.21,
+                                        3.83
+                                      ],
+                                      [
+                                        -2.5,
+                                        4.33
+                                      ],
+                                      [
+                                        -1.71,
+                                        4.7
+                                      ],
+                                      [
+                                        -0.87,
+                                        4.92
+                                      ],
+                                      [
+                                        0,
+                                        5
+                                      ]
+                                    ]
+                                  ]
+                                },
+                                "symbol": {
+                                  "type": "CIMPolygonSymbol",
+                                  "symbolLayers": [
+                                    {
+                                      "type": "CIMSolidStroke",
+                                      "enable": true,
+                                      "capStyle": "Round",
+                                      "joinStyle": "Round",
+                                      "lineStyle3D": "Strip",
+                                      "miterLimit": 10,
+                                      "width": 0.6,
+                                      "height3D": 1,
+                                      "anchor3D": "Center",
+                                      "color": [
+                                        0,
+                                        0,
+                                        0,
+                                        255
+                                      ]
+                                    },
+                                    {
+                                      "type": "CIMSolidFill",
+                                      "enable": true,
+                                      "color": [
+                                        230,
+                                        0,
+                                        0,
+                                        255
+                                      ]
+                                    }
+                                  ],
+                                  "angleAlignment": "Map"
+                                }
+                              }
+                            ],
+                            "scaleSymbolsProportionally": true,
+                            "respectFrame": true
+                          }
+                        ],
+                        "haloSize": 1,
+                        "scaleX": 1,
+                        "angleAlignment": "Display"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Proposed"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "description": "Existing",
+                "label": "Known Existing Data Centers",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMPointSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMVectorMarker",
+                        "enable": true,
+                        "anchorPoint": {
+                          "x": 0,
+                          "y": 0,
+                          "z": 0
+                        },
+                        "anchorPointUnits": "Relative",
+                        "dominantSizeAxis3D": "Y",
+                        "size": 10,
+                        "billboardMode3D": "FaceNearPlane",
+                        "frame": {
+                          "xmin": -5,
+                          "ymin": -5,
+                          "xmax": 5,
+                          "ymax": 5
+                        },
+                        "markerGraphics": [
+                          {
+                            "type": "CIMMarkerGraphic",
+                            "geometry": {
+                              "rings": [
+                                [
+                                  [
+                                    0,
+                                    5
+                                  ],
+                                  [
+                                    0.87,
+                                    4.92
+                                  ],
+                                  [
+                                    1.71,
+                                    4.7
+                                  ],
+                                  [
+                                    2.5,
+                                    4.33
+                                  ],
+                                  [
+                                    3.21,
+                                    3.83
+                                  ],
+                                  [
+                                    3.83,
+                                    3.21
+                                  ],
+                                  [
+                                    4.33,
+                                    2.5
+                                  ],
+                                  [
+                                    4.7,
+                                    1.71
+                                  ],
+                                  [
+                                    4.92,
+                                    0.87
+                                  ],
+                                  [
+                                    5,
+                                    0
+                                  ],
+                                  [
+                                    4.92,
+                                    -0.87
+                                  ],
+                                  [
+                                    4.7,
+                                    -1.71
+                                  ],
+                                  [
+                                    4.33,
+                                    -2.5
+                                  ],
+                                  [
+                                    3.83,
+                                    -3.21
+                                  ],
+                                  [
+                                    3.21,
+                                    -3.83
+                                  ],
+                                  [
+                                    2.5,
+                                    -4.33
+                                  ],
+                                  [
+                                    1.71,
+                                    -4.7
+                                  ],
+                                  [
+                                    0.87,
+                                    -4.92
+                                  ],
+                                  [
+                                    0,
+                                    -5
+                                  ],
+                                  [
+                                    -0.87,
+                                    -4.92
+                                  ],
+                                  [
+                                    -1.71,
+                                    -4.7
+                                  ],
+                                  [
+                                    -2.5,
+                                    -4.33
+                                  ],
+                                  [
+                                    -3.21,
+                                    -3.83
+                                  ],
+                                  [
+                                    -3.83,
+                                    -3.21
+                                  ],
+                                  [
+                                    -4.33,
+                                    -2.5
+                                  ],
+                                  [
+                                    -4.7,
+                                    -1.71
+                                  ],
+                                  [
+                                    -4.92,
+                                    -0.87
+                                  ],
+                                  [
+                                    -5,
+                                    0
+                                  ],
+                                  [
+                                    -4.92,
+                                    0.87
+                                  ],
+                                  [
+                                    -4.7,
+                                    1.71
+                                  ],
+                                  [
+                                    -4.33,
+                                    2.5
+                                  ],
+                                  [
+                                    -3.83,
+                                    3.21
+                                  ],
+                                  [
+                                    -3.21,
+                                    3.83
+                                  ],
+                                  [
+                                    -2.5,
+                                    4.33
+                                  ],
+                                  [
+                                    -1.71,
+                                    4.7
+                                  ],
+                                  [
+                                    -0.87,
+                                    4.92
+                                  ],
+                                  [
+                                    0,
+                                    5
+                                  ]
+                                ]
+                              ]
+                            },
+                            "symbol": {
+                              "type": "CIMPolygonSymbol",
+                              "symbolLayers": [
+                                {
+                                  "type": "CIMSolidStroke",
+                                  "enable": true,
+                                  "capStyle": "Round",
+                                  "joinStyle": "Round",
+                                  "lineStyle3D": "Strip",
+                                  "miterLimit": 10,
+                                  "width": 0.6,
+                                  "height3D": 1,
+                                  "anchor3D": "Center",
+                                  "color": [
+                                    255,
+                                    255,
+                                    255,
+                                    255
+                                  ]
+                                },
+                                {
+                                  "type": "CIMSolidFill",
+                                  "enable": true,
+                                  "color": [
+                                    255,
+                                    127,
+                                    127,
+                                    255
+                                  ]
+                                }
+                              ],
+                              "angleAlignment": "Map"
+                            }
+                          }
+                        ],
+                        "scaleSymbolsProportionally": true,
+                        "respectFrame": true
+                      }
+                    ],
+                    "haloSize": 1,
+                    "scaleX": 1,
+                    "angleAlignment": "Display"
+                  }
+                },
+                "value": "Existing"
+              },
+              {
+                "description": "Proposed",
+                "label": "Proposed Data Centers",
+                "symbol": {
+                  "type": "CIMSymbolReference",
+                  "symbol": {
+                    "type": "CIMPointSymbol",
+                    "symbolLayers": [
+                      {
+                        "type": "CIMVectorMarker",
+                        "enable": true,
+                        "anchorPoint": {
+                          "x": 0,
+                          "y": 0,
+                          "z": 0
+                        },
+                        "anchorPointUnits": "Relative",
+                        "dominantSizeAxis3D": "Y",
+                        "size": 10,
+                        "billboardMode3D": "FaceNearPlane",
+                        "frame": {
+                          "xmin": -5,
+                          "ymin": -5,
+                          "xmax": 5,
+                          "ymax": 5
+                        },
+                        "markerGraphics": [
+                          {
+                            "type": "CIMMarkerGraphic",
+                            "geometry": {
+                              "rings": [
+                                [
+                                  [
+                                    0,
+                                    5
+                                  ],
+                                  [
+                                    0.87,
+                                    4.92
+                                  ],
+                                  [
+                                    1.71,
+                                    4.7
+                                  ],
+                                  [
+                                    2.5,
+                                    4.33
+                                  ],
+                                  [
+                                    3.21,
+                                    3.83
+                                  ],
+                                  [
+                                    3.83,
+                                    3.21
+                                  ],
+                                  [
+                                    4.33,
+                                    2.5
+                                  ],
+                                  [
+                                    4.7,
+                                    1.71
+                                  ],
+                                  [
+                                    4.92,
+                                    0.87
+                                  ],
+                                  [
+                                    5,
+                                    0
+                                  ],
+                                  [
+                                    4.92,
+                                    -0.87
+                                  ],
+                                  [
+                                    4.7,
+                                    -1.71
+                                  ],
+                                  [
+                                    4.33,
+                                    -2.5
+                                  ],
+                                  [
+                                    3.83,
+                                    -3.21
+                                  ],
+                                  [
+                                    3.21,
+                                    -3.83
+                                  ],
+                                  [
+                                    2.5,
+                                    -4.33
+                                  ],
+                                  [
+                                    1.71,
+                                    -4.7
+                                  ],
+                                  [
+                                    0.87,
+                                    -4.92
+                                  ],
+                                  [
+                                    0,
+                                    -5
+                                  ],
+                                  [
+                                    -0.87,
+                                    -4.92
+                                  ],
+                                  [
+                                    -1.71,
+                                    -4.7
+                                  ],
+                                  [
+                                    -2.5,
+                                    -4.33
+                                  ],
+                                  [
+                                    -3.21,
+                                    -3.83
+                                  ],
+                                  [
+                                    -3.83,
+                                    -3.21
+                                  ],
+                                  [
+                                    -4.33,
+                                    -2.5
+                                  ],
+                                  [
+                                    -4.7,
+                                    -1.71
+                                  ],
+                                  [
+                                    -4.92,
+                                    -0.87
+                                  ],
+                                  [
+                                    -5,
+                                    0
+                                  ],
+                                  [
+                                    -4.92,
+                                    0.87
+                                  ],
+                                  [
+                                    -4.7,
+                                    1.71
+                                  ],
+                                  [
+                                    -4.33,
+                                    2.5
+                                  ],
+                                  [
+                                    -3.83,
+                                    3.21
+                                  ],
+                                  [
+                                    -3.21,
+                                    3.83
+                                  ],
+                                  [
+                                    -2.5,
+                                    4.33
+                                  ],
+                                  [
+                                    -1.71,
+                                    4.7
+                                  ],
+                                  [
+                                    -0.87,
+                                    4.92
+                                  ],
+                                  [
+                                    0,
+                                    5
+                                  ]
+                                ]
+                              ]
+                            },
+                            "symbol": {
+                              "type": "CIMPolygonSymbol",
+                              "symbolLayers": [
+                                {
+                                  "type": "CIMSolidStroke",
+                                  "enable": true,
+                                  "capStyle": "Round",
+                                  "joinStyle": "Round",
+                                  "lineStyle3D": "Strip",
+                                  "miterLimit": 10,
+                                  "width": 0.6,
+                                  "height3D": 1,
+                                  "anchor3D": "Center",
+                                  "color": [
+                                    0,
+                                    0,
+                                    0,
+                                    255
+                                  ]
+                                },
+                                {
+                                  "type": "CIMSolidFill",
+                                  "enable": true,
+                                  "color": [
+                                    230,
+                                    0,
+                                    0,
+                                    255
+                                  ]
+                                }
+                              ],
+                              "angleAlignment": "Map"
+                            }
+                          }
+                        ],
+                        "scaleSymbolsProportionally": true,
+                        "respectFrame": true
+                      }
+                    ],
+                    "haloSize": 1,
+                    "scaleX": 1,
+                    "angleAlignment": "Display"
+                  }
+                },
+                "value": "Proposed"
+              }
+            ]
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "never"
+                },
+                "fieldName": "OBJECTID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": false,
+                "label": "OBJECTID",
+                "visible": true
+              },
+              {
+                "fieldName": "PEC_ID",
+                "isEditable": true,
+                "label": "PEC_ID",
+                "visible": true
+              },
+              {
+                "fieldName": "Locality",
+                "isEditable": true,
+                "label": "Locality",
+                "visible": true
+              },
+              {
+                "fieldName": "Name",
+                "isEditable": true,
+                "label": "Name",
+                "visible": true
+              },
+              {
+                "fieldName": "Owner_Applicant",
+                "isEditable": true,
+                "label": "Owner_Applicant",
+                "visible": true
+              },
+              {
+                "fieldName": "Street_Address",
+                "isEditable": true,
+                "label": "Street_Address",
+                "visible": true
+              },
+              {
+                "fieldName": "Parcel_ID",
+                "isEditable": true,
+                "label": "Parcel_ID",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "Acres",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "Acres",
+                "visible": true
+              },
+              {
+                "fieldName": "Building_Sq_Ft",
+                "isEditable": true,
+                "label": "Building_Sq_Ft",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "MW_reported",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "MW_reported",
+                "visible": true
+              },
+              {
+                "fieldName": "Construction_Type",
+                "isEditable": true,
+                "label": "Construction_Type",
+                "visible": true
+              },
+              {
+                "fieldName": "Build_Status",
+                "isEditable": true,
+                "label": "Build_Status",
+                "visible": true
+              },
+              {
+                "fieldName": "Notes",
+                "isEditable": true,
+                "label": "Notes",
+                "visible": true
+              },
+              {
+                "fieldName": "Tax_Map_link",
+                "isEditable": true,
+                "label": "Tax_Map_link",
+                "visible": true
+              },
+              {
+                "fieldName": "Source_link",
+                "isEditable": true,
+                "label": "Source_link",
+                "visible": true
+              },
+              {
+                "fieldName": "Lat",
+                "isEditable": true,
+                "label": "Lat",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "Long",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "Long",
+                "visible": true
+              },
+              {
+                "fieldName": "Date_Updated",
+                "isEditable": true,
+                "label": "Date_Updated",
+                "visible": true
+              },
+              {
+                "fieldName": "Updated_By",
+                "isEditable": true,
+                "label": "Updated_By",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "Lat1",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "Lat1",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "expressionInfos": [],
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "OBJECTID",
+            "visible": true
+          },
+          {
+            "fieldName": "PEC_ID",
+            "isEditable": true,
+            "label": "PEC_ID",
+            "visible": true
+          },
+          {
+            "fieldName": "Locality",
+            "isEditable": true,
+            "label": "Locality",
+            "visible": true
+          },
+          {
+            "fieldName": "Name",
+            "isEditable": true,
+            "label": "Name",
+            "visible": true
+          },
+          {
+            "fieldName": "Owner_Applicant",
+            "isEditable": true,
+            "label": "Owner_Applicant",
+            "visible": true
+          },
+          {
+            "fieldName": "Street_Address",
+            "isEditable": true,
+            "label": "Street_Address",
+            "visible": true
+          },
+          {
+            "fieldName": "Parcel_ID",
+            "isEditable": true,
+            "label": "Parcel_ID",
+            "visible": true
+          },
+          {
+            "fieldName": "Acres",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": true,
+            "label": "Acres",
+            "visible": true
+          },
+          {
+            "fieldName": "Building_Sq_Ft",
+            "isEditable": true,
+            "label": "Building_Sq_Ft",
+            "visible": true
+          },
+          {
+            "fieldName": "MW_reported",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": true,
+            "label": "MW_reported",
+            "visible": true
+          },
+          {
+            "fieldName": "Construction_Type",
+            "isEditable": true,
+            "label": "Construction_Type",
+            "visible": true
+          },
+          {
+            "fieldName": "Build_Status",
+            "isEditable": true,
+            "label": "Build_Status",
+            "visible": true
+          },
+          {
+            "fieldName": "Notes",
+            "isEditable": true,
+            "label": "Notes",
+            "visible": true
+          },
+          {
+            "fieldName": "Tax_Map_link",
+            "isEditable": true,
+            "label": "Tax_Map_link",
+            "visible": true
+          },
+          {
+            "fieldName": "Source_link",
+            "isEditable": true,
+            "label": "Source_link",
+            "visible": true
+          },
+          {
+            "fieldName": "Lat",
+            "isEditable": true,
+            "label": "Lat",
+            "visible": true
+          },
+          {
+            "fieldName": "Long",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": true,
+            "label": "Long",
+            "visible": true
+          },
+          {
+            "fieldName": "Date_Updated",
+            "isEditable": true,
+            "label": "Date_Updated",
+            "visible": true
+          },
+          {
+            "fieldName": "Updated_By",
+            "isEditable": true,
+            "label": "Updated_By",
+            "visible": true
+          },
+          {
+            "fieldName": "Lat1",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": true,
+            "label": "Lat1",
+            "visible": true
+          }
+        ],
+        "title": "{Name}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "World_Hillshade_3689",
+        "opacity": 1,
+        "title": "World Hillshade",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "VectorTile_6451",
+        "opacity": 1,
+        "title": "World Topographic Map",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "authoringApp": "ArcGISMapViewer",
+  "authoringAppVersion": "2026.1",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -8919471.585672596,
+        "ymin": 4256222.764647857,
+        "xmax": -8218085.414127855,
+        "ymax": 4771102.587176778
+      }
+    }
+  },
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.36"
+}

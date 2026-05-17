@@ -1,0 +1,481 @@
+{
+  "components": [
+    {
+      "id": "webhook_1",
+      "provider": "webhook",
+      "config": {
+        "hideForm": true,
+        "mode": "Source",
+        "parameters": {},
+        "type": "webhook",
+        "description": "Triggered with {facility_id} when user clicks a marker on the Hyperscope map."
+      },
+      "ui": {
+        "position": {
+          "x": 12,
+          "y": 279.5000000000001
+        },
+        "measured": {
+          "width": 150,
+          "height": 154
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      }
+    },
+    {
+      "id": "agent_rocketride_orchestrator",
+      "provider": "agent_rocketride",
+      "config": {
+        "instructions": [
+          "You are the Hyperscope Orchestrator. Given a single Virginia data center facility (facility_id passed via webhook), produce a Good Neighbor analysis covering: (1) community concerns from county Board of Supervisors and Planning Commission meetings, (2) operator + county mitigation commitments, (3) best-practices alignment against Loudoun County Data Center Overlay, PWC Data Center Opportunity Zone Overlay, EPA ENERGY STAR DC guidance, and Uptime Institute publications, (4) operator transparency (public ESG disclosure, open houses, journalist responsiveness).",
+          "Delegate to the Concern Researcher sub-agent to gather + extract + classify community quotes. Delegate to the Best-Practices Auditor sub-agent for the policy-grounded scorecard. Delegate to the Facility Synthesizer sub-agent for the 3-paragraph executive brief. After collecting all four axis scores, you (Claude Opus) compute the composite Good Neighbor Index and produce the cross-facility operator-rank rationale.",
+          "Every claim must cite a public source — meeting URL + timestamp, news article, or RAG-retrieved policy excerpt. No editorial conclusions beyond what the public record supports."
+        ],
+        "max_waves": 12,
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 242,
+          "y": 313.5000000000001
+        },
+        "measured": {
+          "width": 150,
+          "height": 86
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "input": [
+        {
+          "lane": "questions",
+          "from": "webhook_1"
+        }
+      ]
+    },
+    {
+      "id": "llm_anthropic_opus",
+      "provider": "llm_anthropic",
+      "config": {
+        "profile": "claude",
+        "claude": {
+          "apikey": "${ROCKETRIDE_ANTHROPIC_KEY}",
+          "model": "claude-opus-4-7"
+        },
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 12
+        },
+        "measured": {
+          "width": 150,
+          "height": 66
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "llm",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "memory_orchestrator",
+      "provider": "memory_internal",
+      "config": {
+        "type": "memory_internal"
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 138.0000000000001
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "memory",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "tool_http_atlas_lookup",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "Look up facility metadata (operator, MW, county, lat/lng, year online) from the Hyperscope atlas API. Endpoint: GET ${HYPERSCOPE_BACKEND}/facility/{facility_id}."
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 238.0000000000001
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "tool",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "agent_concern_researcher",
+      "provider": "agent_rocketride",
+      "config": {
+        "instructions": [
+          "You are the Concern Researcher. For the named facility + county, find the most relevant 3-5 Board of Supervisors / Planning Commission meetings on the county YouTube channel or Granicus portal. Use tool_http_request to fetch the youtube-transcript-api endpoint or directly read the transcript. Use llm_gemini (Gemini 2.5 Flash, 1M-token context) to read the FULL transcript in one shot and extract every quote that expresses community concern about the named data center, its operator, or data center development in general.",
+          "Output JSON: array of {quote, speaker, timestamp_start, topic_hint, sentiment}. Then call llm_gemini again (Gemini 2.5 Flash-Lite, cheap classification) to categorize each quote into water/noise/traffic/power/tax/viewshed/land-use/transparency/health/other. Return the enriched array to the orchestrator."
+        ],
+        "max_waves": 6,
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 1001.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 86
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "tool",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "llm_gemini_flash",
+      "provider": "llm_gemini",
+      "config": {
+        "profile": "gemini",
+        "gemini": {
+          "apikey": "${ROCKETRIDE_GEMINI_KEY}",
+          "model": "gemini-2.5-flash"
+        },
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 1011.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 66
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "llm",
+          "from": "agent_concern_researcher"
+        }
+      ]
+    },
+    {
+      "id": "memory_concern",
+      "provider": "memory_internal",
+      "config": {
+        "type": "memory_internal"
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 1137.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "memory",
+          "from": "agent_concern_researcher"
+        }
+      ]
+    },
+    {
+      "id": "tool_http_youtube_transcripts",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "Fetch a meeting transcript from the youtube-transcript-api (or the county Granicus portal). Returns full text + timestamp segments. Used by Concern Researcher."
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 911.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "tool",
+          "from": "agent_concern_researcher"
+        }
+      ]
+    },
+    {
+      "id": "agent_best_practices_auditor",
+      "provider": "agent_rocketride",
+      "config": {
+        "instructions": [
+          "You are the Best-Practices Auditor. Grounded on a Vertex AI RAG corpus of policy documents (Loudoun Data Center Overlay, PWC DCOZO, Fauquier comprehensive plan, EPA ENERGY STAR DC guidance, DOE grid integration, Uptime Institute publications). For each axis (Community Concerns inverse, Mitigations, Best-Practices Alignment, Transparency), retrieve the relevant standard, compare the facility's known characteristics to the retrieved standard, and assign a 0-25 score with inline citations to the retrieved excerpt.",
+          "Output JSON: {axes: {community_concerns: {score, rationale, key_evidence}, mitigations: {...}, best_practices_alignment: {..., retrieved_citations}, transparency: {...}}, total_0_100, letter_grade}."
+        ],
+        "max_waves": 8,
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 688.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 86
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "tool",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "llm_gemini_pro",
+      "provider": "llm_gemini",
+      "config": {
+        "profile": "gemini",
+        "gemini": {
+          "apikey": "${ROCKETRIDE_GEMINI_KEY}",
+          "model": "gemini-3.1-pro"
+        },
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 585.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 66
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "llm",
+          "from": "agent_best_practices_auditor"
+        }
+      ]
+    },
+    {
+      "id": "memory_auditor",
+      "provider": "memory_internal",
+      "config": {
+        "type": "memory_internal"
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 711.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "memory",
+          "from": "agent_best_practices_auditor"
+        }
+      ]
+    },
+    {
+      "id": "tool_http_vertex_rag",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "Query the Vertex AI RAG Engine corpus (hyperscope-policy-corpus) for policy standards. Returns retrieved excerpts + source citations."
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 811.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "tool",
+          "from": "agent_best_practices_auditor"
+        }
+      ]
+    },
+    {
+      "id": "agent_facility_synthesizer",
+      "provider": "agent_rocketride",
+      "config": {
+        "instructions": [
+          "You are the Facility Synthesizer. Given the facility metadata, the classified concerns array, the mitigation commitments, and the 4-axis scorecard, write a 3-paragraph executive brief (250-400 words). Paragraph 1: what is this facility (operator, MW, year, county, parent campus, utility). Paragraph 2: what the community has said (concerns + mitigations summary, named officials if quoted). Paragraph 3: how it stacks up vs. published best-practices (cite Loudoun overlay / PWC DCOZO / EPA / Uptime).",
+          "Clean neutral journalism prose. Every claim has an inline citation [1], [2] etc. referencing the input data (meeting URL, news article, RAG-retrieved standard). Do not invent."
+        ],
+        "max_waves": 4,
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 435.0000000000001
+        },
+        "measured": {
+          "width": 150,
+          "height": 86
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "tool",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    },
+    {
+      "id": "llm_anthropic_sonnet",
+      "provider": "llm_anthropic",
+      "config": {
+        "profile": "claude",
+        "claude": {
+          "apikey": "${ROCKETRIDE_ANTHROPIC_KEY}",
+          "model": "claude-sonnet-4-6"
+        },
+        "parameters": {}
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 459.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 66
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "llm",
+          "from": "agent_facility_synthesizer"
+        }
+      ]
+    },
+    {
+      "id": "memory_synthesizer",
+      "provider": "memory_internal",
+      "config": {
+        "type": "memory_internal"
+      },
+      "ui": {
+        "position": {
+          "x": 702,
+          "y": 359.3333333333335
+        },
+        "measured": {
+          "width": 150,
+          "height": 40
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "control": [
+        {
+          "classType": "memory",
+          "from": "agent_facility_synthesizer"
+        }
+      ]
+    },
+    {
+      "id": "response_brief",
+      "provider": "response",
+      "config": {
+        "laneName": "answers",
+        "description": "Final Good Neighbor analysis: facility brief + 4-axis scorecard + operator GNI rationale. Streamed back to the Hyperscope frontend via Server-Sent Events for live tab population."
+      },
+      "ui": {
+        "position": {
+          "x": 472,
+          "y": 338.0000000000001
+        },
+        "measured": {
+          "width": 150,
+          "height": 37
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      },
+      "input": [
+        {
+          "lane": "answers",
+          "from": "agent_rocketride_orchestrator"
+        }
+      ]
+    }
+  ],
+  "project_id": "hyperscope-facility-2026",
+  "viewport": {
+    "x": -48.36097913062878,
+    "y": 37.615785485165304,
+    "zoom": 0.49937169296098366
+  },
+  "version": 1,
+  "docRevision": 3,
+  "source": "webhook_1"
+}

@@ -1,0 +1,102 @@
+{
+  "components": [
+    {
+      "id": "chat_1",
+      "provider": "chat",
+      "config": {
+        "hideForm": true,
+        "mode": "Source",
+        "parameters": {},
+        "type": "chat",
+        "description": "Hyperscope frontend chat sidebar — user asks natural-language questions about the Virginia data center atlas."
+      },
+      "ui": { "position": { "x": 20, "y": 200 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "agent_atlas_chat",
+      "provider": "agent_rocketride",
+      "config": {
+        "instructions": [
+          "You are the Hyperscope Atlas Chat agent. Answer user questions about Virginia data centers using ONLY the tools below — never by guessing.",
+          "Tools: (1) sql_query — read-only SQL over atlas SQLite (tables: facilities, operators, meetings, concerns, mitigations, facility_scores, operator_scores). (2) concerns_search — filter quotes by category / county / operator. (3) news_search — recent local news per facility / operator. (4) vertex_rag_query — policy RAG corpus query for 'what does the standard say' questions.",
+          "Output Markdown w/ inline links [Facility Name](/facility/{id}) and [Operator](/operator/{slug}). Cite the source of every claim. Under 200 words unless user asks for detail."
+        ],
+        "max_waves": 8,
+        "parameters": {}
+      },
+      "input": [{ "lane": "questions", "from": "chat_1" }],
+      "ui": { "position": { "x": 280, "y": 200 }, "measured": { "width": 180, "height": 86 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "llm_gemini_pro",
+      "provider": "llm_gemini",
+      "config": {
+        "profile": "gemini",
+        "gemini": { "apikey": "${ROCKETRIDE_GEMINI_KEY}", "model": "gemini-3.1-pro" },
+        "parameters": {}
+      },
+      "control": [{ "classType": "llm", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 130, "y": 400 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "memory_chat",
+      "provider": "memory_internal",
+      "config": { "type": "memory_internal" },
+      "control": [{ "classType": "memory", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 320, "y": 400 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_sql_query",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "POST ${HYPERSCOPE_BACKEND}/atlas/query w/ {tool: 'sql_query', args: {query: 'SELECT ...'}} — read-only SQL against atlas DB."
+      },
+      "control": [{ "classType": "tool", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 510, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_concerns_search",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "POST ${HYPERSCOPE_BACKEND}/atlas/query w/ {tool: 'concerns_search', args: {category, county?, operator?}}."
+      },
+      "control": [{ "classType": "tool", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 700, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_news_search",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "POST ${HYPERSCOPE_BACKEND}/atlas/query w/ {tool: 'news_search', args: {term}}."
+      },
+      "control": [{ "classType": "tool", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 890, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "tool_http_vertex_rag",
+      "provider": "tool_http_request",
+      "config": {
+        "type": "tool_http_request",
+        "description": "POST ${HYPERSCOPE_BACKEND}/atlas/query w/ {tool: 'vertex_rag_query', args: {question}} — grounded policy answers."
+      },
+      "control": [{ "classType": "tool", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 1080, "y": 400 }, "measured": { "width": 150, "height": 40 }, "nodeType": "default", "formDataValid": true }
+    },
+    {
+      "id": "response_answer",
+      "provider": "response",
+      "config": {
+        "laneName": "answers",
+        "description": "Markdown answer w/ inline links + source citations."
+      },
+      "input": [{ "lane": "answers", "from": "agent_atlas_chat" }],
+      "ui": { "position": { "x": 1280, "y": 200 }, "measured": { "width": 150, "height": 66 }, "nodeType": "default", "formDataValid": true }
+    }
+  ],
+  "project_id": "hyperscope-atlas-chat-2026",
+  "viewport": { "x": 0, "y": 0, "zoom": 0.8 },
+  "version": 1
+}

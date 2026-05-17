@@ -1,0 +1,223 @@
+{
+  "corpus_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952",
+  "summary": {
+    "fetched": 25,
+    "unfetchable": 7,
+    "uploaded": 8,
+    "skipped_existing": 16,
+    "failed": 1,
+    "split_uploaded": 0
+  },
+  "uploads": [
+    {
+      "display_name": "VA_POLICY_synthetic_state_policy_summary",
+      "status": "exists",
+      "source_url": "hyperscope://data/state_policy.json",
+      "size_bytes": 16494
+    },
+    {
+      "display_name": "VA_POLICY_synthetic_energy_ratepayer_summary",
+      "status": "exists",
+      "source_url": "hyperscope://data/energy_ratepayer.json",
+      "size_bytes": 20845
+    },
+    {
+      "display_name": "VA_POLICY_synthetic_why_virginia_deep",
+      "status": "exists",
+      "source_url": "hyperscope://data/why_virginia_deep.json",
+      "size_bytes": 14865
+    },
+    {
+      "display_name": "VA_POLICY_img-vasierra-club_unconstraineddemand-singlepage",
+      "status": "exists",
+      "source_url": "https://img.vasierra.club/UnconstrainedDemand_SinglePage.pdf",
+      "size_bytes": 11551319
+    },
+    {
+      "display_name": "VA_POLICY_jlarc-virginia-gov_landing-2024-data-centers-in-virginia",
+      "status": "exists",
+      "source_url": "https://jlarc.virginia.gov/landing-2024-data-centers-in-virginia.asp",
+      "size_bytes": 24148
+    },
+    {
+      "display_name": "VA_POLICY_jlarc-virginia-gov_rpt598",
+      "status": "exists",
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf",
+      "size_bytes": 10096964
+    },
+    {
+      "display_name": "VA_POLICY_protectpwc-org_root",
+      "status": "exists",
+      "source_url": "https://protectpwc.org",
+      "size_bytes": 2411
+    },
+    {
+      "display_name": "VA_POLICY_virginiageneralassembly-gov_root",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700284870656583505",
+      "status": "uploaded",
+      "size_bytes": 1783,
+      "source_url": "https://virginiageneralassembly.gov/",
+      "indexed_at": "2026-05-17T17:22:19.514706+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_virginiageneralassembly-gov_writingtoyourlegislators-php",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700284924811440255",
+      "status": "uploaded",
+      "size_bytes": 1820,
+      "source_url": "https://virginiageneralassembly.gov/virginia/writingToYourLegislators.php",
+      "indexed_at": "2026-05-17T17:22:24.238899+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_cleanvirginia-org_dominions-2025-rate-case-issue-alert",
+      "status": "exists",
+      "source_url": "https://www.cleanvirginia.org/wp-content/uploads/2025/06/Dominions-2025-Rate-Case-Issue-Alert.pdf",
+      "size_bytes": 2010663
+    },
+    {
+      "display_name": "VA_POLICY_dominionenergy-com_irp",
+      "status": "exists",
+      "source_url": "https://www.dominionenergy.com/about/our-company/irp",
+      "size_bytes": 2086
+    },
+    {
+      "display_name": "VA_POLICY_irs-gov_tax-cuts-and-jobs-act-a-comparison-for-businesses",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700284960121320260",
+      "status": "uploaded",
+      "size_bytes": 18349,
+      "source_url": "https://www.irs.gov/newsroom/tax-cuts-and-jobs-act-a-comparison-for-businesses",
+      "indexed_at": "2026-05-17T17:22:30.221939+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_loudoun-gov_data-centers-in-loudoun-county",
+      "status": "exists",
+      "source_url": "https://www.loudoun.gov/5676/Data-Centers-in-Loudoun-County",
+      "size_bytes": 1563
+    },
+    {
+      "display_name": "VA_POLICY_loudoun-gov_the-impact-of-data-centers-on-the-state-and-local-economies-of-virginia-pdf",
+      "status": "failed",
+      "error": "('Failed in indexing the RagFile due to: ', {'code': 3, 'message': 'Got error processing file type pdf PDF was invalid or file contains no text pages. If the PDF is valid, consider using the DocAI Lay",
+      "source_url": "https://www.loudoun.gov/DocumentCenter/View/162793/The-Impact-of-Data-Centers-on-the-State-and-Local-Economies-of-Virginia-PDF"
+    },
+    {
+      "display_name": "VA_POLICY_loudoun-gov_datacenters",
+      "status": "exists",
+      "source_url": "https://www.loudoun.gov/datacenters",
+      "size_bytes": 6090
+    },
+    {
+      "display_name": "VA_POLICY_oag-state-va-us_root",
+      "status": "exists",
+      "source_url": "https://www.oag.state.va.us",
+      "size_bytes": 2013
+    },
+    {
+      "display_name": "VA_POLICY_pecva-org_data-centers",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700285047382414882",
+      "status": "uploaded",
+      "size_bytes": 6733,
+      "source_url": "https://www.pecva.org/category/work/energy-work/data-centers/",
+      "indexed_at": "2026-05-17T17:22:38.816593+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_pecva-org_data-centers",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700285073820977298",
+      "status": "uploaded",
+      "size_bytes": 6733,
+      "source_url": "https://www.pecva.org/issues/data-centers/",
+      "indexed_at": "2026-05-17T17:22:42.365957+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_pecva-org_the-scc-must-protect-ratepayers-from-big-techs-skyrocketing-energy-bill",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700285134973122174",
+      "status": "uploaded",
+      "size_bytes": 13056,
+      "source_url": "https://www.pecva.org/region/albemarle-charlottesville-region/the-scc-must-protect-ratepayers-from-big-techs-skyrocketing-energy-bill/",
+      "indexed_at": "2026-05-17T17:22:49.295590+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_pjm-com_2025-2026-base-residual-auction-report",
+      "status": "exists",
+      "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2025-2026/2025-2026-base-residual-auction-report.pdf",
+      "size_bytes": 1834375
+    },
+    {
+      "display_name": "VA_POLICY_pwconserve-org_root",
+      "status": "exists",
+      "source_url": "https://www.pwconserve.org",
+      "size_bytes": 2254
+    },
+    {
+      "display_name": "VA_POLICY_scc-virginia-gov_scc-data-center-initiatives-02-2026",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700285168769367614",
+      "status": "uploaded",
+      "size_bytes": 150073,
+      "source_url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/scc-data-center-initiatives-02-2026.pdf",
+      "indexed_at": "2026-05-17T17:22:53.452170+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_selc-org_dominion-customers-to-see-rate-increase-though-scc-takes-steps-designed-to-ensur",
+      "resource_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5700285202614269759",
+      "status": "uploaded",
+      "size_bytes": 5663,
+      "source_url": "https://www.selc.org/press-release/dominion-customers-to-see-rate-increase-though-scc-takes-steps-designed-to-ensure-data-centers-pay-fair-share/",
+      "indexed_at": "2026-05-17T17:22:57.717128+00:00"
+    },
+    {
+      "display_name": "VA_POLICY_sierraclub-org_local-guidelines-data-centers",
+      "status": "exists",
+      "source_url": "https://www.sierraclub.org/virginia/local-guidelines-data-centers",
+      "size_bytes": 10387
+    },
+    {
+      "display_name": "VA_POLICY_vaco-org_loudoun-county-data-very-short-center-brief-oct-20-2025",
+      "status": "exists",
+      "source_url": "https://www.vaco.org/wp-content/uploads/2025/11/Loudoun-County-Data-VERY-SHORT-Center-Brief-Oct-20-2025.pdf",
+      "size_bytes": 589517
+    }
+  ],
+  "unfetchable": [
+    {
+      "url": "https://www.battlefields.org/give/save-battlefields/save-virginia-battlefields-data-centers",
+      "skipped": true,
+      "status_code": 403,
+      "reason": "anti_bot"
+    },
+    {
+      "url": "https://www.biz.loudoun.gov/our-story/aol-opens-headquarters-in-dulles/",
+      "skipped": true,
+      "reason": "thin_text",
+      "size_bytes": 322
+    },
+    {
+      "url": "https://www.loudoun.gov/bos",
+      "skipped": true,
+      "reason": "thin_text",
+      "size_bytes": 457
+    },
+    {
+      "url": "https://www.pjm.com/about-pjm",
+      "skipped": true,
+      "reason": "thin_text",
+      "size_bytes": 0
+    },
+    {
+      "url": "https://www.vedp.org/about-virginia/talent",
+      "skipped": true,
+      "status_code": 403,
+      "reason": "anti_bot"
+    },
+    {
+      "url": "https://www.vedp.org/data-and-downloads/reports",
+      "skipped": true,
+      "status_code": 403,
+      "reason": "anti_bot"
+    },
+    {
+      "url": "https://www.vedp.org/industry/data-centers",
+      "skipped": true,
+      "status_code": 403,
+      "reason": "anti_bot"
+    }
+  ]
+}

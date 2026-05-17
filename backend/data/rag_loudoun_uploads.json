@@ -1,0 +1,973 @@
+{
+  "corpus_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952",
+  "pdf_uploads": [
+    {
+      "display_name": "LOUDOUN_Apr212026_BoardofSupervisorsBusinessMeet_clip8161_Item08LEGI-2024-0059NOVEC-DeimosSubstation",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699966165935477295",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Feb182026_BoardofSupervisorsBusinessMeet_clip8120_Item07LEGI-2024-0031AutoWorldSubstation",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699966380776043069",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul92025_BoardofSupervisorsPublicHearin_clip7980_Item06APPL-2025-0002-LEGI-2024-0043TuscaroraLandbay3Substati",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699966693833238840",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul152025_BoardofSupervisorsBusinessMeet_clip7984_Item03gTimelineExtension-LEGI-2024-0056DullesTechnologyPark-",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699966780770098235",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_May272025_PlanningCommissionPublicHearin_clip7956_Item4-LEGI-2024-0043TuscaroraLandbay3Substation-StaffPresent",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699966860444784560",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Mar182025_BoardofSupervisorsBusinessMeet_clip7909_Item05LEGI-2023-0109NOVECSouthforkSubstation",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699967327560422175",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep162025_BoardofSupervisorsBusinessMeet_clip8024_Item06LEGI-2024-0043TuscaroraLandbay3Substation",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699967406805073555",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Mar242026_PlanningCommissionWorkSession&_clip8146_PCPHItem4LEGI-2025-0015SDCAshburnI_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968508838824548",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Mar242026_PlanningCommissionWorkSession&_clip8146_PCPHItem4LEGI-2025-0015SDCAshburnI_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968561952134503",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Mar242026_PlanningCommissionWorkSession&_clip8146_PCPHItem4LEGI-2025-0015SDCAshburnI_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968605977137777",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Mar242026_PlanningCommissionWorkSession&_clip8146_PCPHItem4LEGI-2025-0015SDCAshburnI_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968716239096255",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Mar242026_PlanningCommissionWorkSession&_clip8146_PCPHItem4LEGI-2025-0015SDCAshburnI_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968773542448157",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968849676247109",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699968889086880709",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969004437525893",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969053689311049",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969084602830669",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969129415041839",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969175629456276",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969217254230134",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov122025_BoardofSupervisorsPublicHearin_clip8060_Item11LEGI-2024-0031AutoWorldSubstation_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969262274460824",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969394811724622",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969547781678127",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969622271238411",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969686408938433",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969734256794998",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969768828654707",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969826152985570",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969889611273404",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep232025_PlanningCommissionPublicHearin_clip8026_Item7LEGI-2024-0031AutoWorldSubstation_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699969943168788113",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep32025_BoardofSupervisorsBusinessMeet_clip8008_Item01fTLUCReport-LEGI-2023-0074BelmontCoveRezoningandAppend_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970020588017907",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep32025_BoardofSupervisorsBusinessMeet_clip8008_Item01fTLUCReport-LEGI-2023-0074BelmontCoveRezoningandAppend_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970079509147426",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep32025_BoardofSupervisorsBusinessMeet_clip8008_Item01fTLUCReport-LEGI-2023-0074BelmontCoveRezoningandAppend_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970137844333102",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep32025_BoardofSupervisorsBusinessMeet_clip8008_Item01fTLUCReport-LEGI-2023-0074BelmontCoveRezoningandAppend_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970229720741998",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep32025_BoardofSupervisorsBusinessMeet_clip8008_Item01fTLUCReport-LEGI-2023-0074BelmontCoveRezoningandAppend_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970273209977006",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Sep32025_BoardofSupervisorsBusinessMeet_clip8008_Item01fTLUCReport-LEGI-2023-0074BelmontCoveRezoningandAppend_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970326743539969",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970441621759227",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970545393143817",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970603296524390",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970719809232687",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970776430720627",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970818644831567",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970856427227493",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970912475372550",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699970977861970178",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699971068640846019",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part10",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699971157850255375",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jan212026_BoardofSupervisorsBusinessMeet_clip8096_Item12LEGI-2024-0038AspenSubstation_part11",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699971206130187716",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973458036620058",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973512524055718",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973623480536222",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973721156699113",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973792674048395",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973866648302594",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699973917660352747",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974010069511805",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974077229621115",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974167174248922",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part10",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974294049893160",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part11",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974392925595098",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part12",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974552846509741",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974688621212599",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699974754250100527",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975016739813812",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975168401645015",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975306665916094",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975381579414625",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975464413395723",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975516569341504",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975560445860232",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975602773055573",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part10",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975644188422531",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part11",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975681212613478",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part12",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975726618355377",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part13",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975780313798938",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part14",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975923508545453",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part15",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699975992342706796",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part16",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976044824526085",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part17",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976141571688502",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part18",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976233390759389",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part19",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976295110182524",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976375731766387",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976486376188502",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976512874819311",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976573819650740",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976628211564728",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976677350522627",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976735787418629",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976771238752284",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976804566056581",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976831813918563",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976853417755104",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976888838834767",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976928516336414",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699976967609292441",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977024761420343",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977103162805150",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977183424250617",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part10",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977219494696797",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977262908909753",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977347500194655",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part11",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977393087673167",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977420193458805",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jul292025_PlanningCommissionPublicHearin_clip7991_Item4-LEGI-2024-0018WestBelmont-StaffReport_part12",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977462156144435",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977595874603816",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977824679417939",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977884538083819",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699977981798695957",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978114407836807",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978183033934031",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978263615299938",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978319935307177",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978396236471084",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978441466662917",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part10",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978493090187663",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part11",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978526919586705",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part12",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978572080250238",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part13",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978608486122585",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part14",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978757298202129",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part15",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978824100296208",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part16",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978862788723296",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part17",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699978943103856351",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part18",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979036892405801",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Jun112025_BoardofSupervisorsPublicHearin_clip7963_Item07LEGI-2023-0074BelmontCoveRezoningandAppendage_part19",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979102976952990",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part00",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979201491126330",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part01",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979320555420829",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part02",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979377913217738",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part03",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979427717364947",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part04",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979592687028626",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part05",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699979846895788964",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part06",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699980019666067345",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part07",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699980118105136550",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part08",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699980198348898609",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    },
+    {
+      "display_name": "LOUDOUN_Nov132025_PlanningCommissionWorkSession_clip8063_Item3LEGI-2024-0018WestBelmontZMAP-2024-0003_part09",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699980233183761234",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "facility_id": 33
+    }
+  ],
+  "transcript_uploads": [
+    {
+      "display_name": "LOUDOUN_TRANSCRIPT_m39_BelmontInnovationCampusPublicHearing",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699967470863580212",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "meeting_id": 39,
+      "facility_id": 33,
+      "source": "YouTube",
+      "title": "Belmont Innovation Campus Public Hearing"
+    },
+    {
+      "display_name": "LOUDOUN_TRANSCRIPT_m38_PECVirtualCommunityMeetingonDataCentersEnergyInfrastructureinLoudoun",
+      "resource_name": "projects/797247445957/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699967524768014997",
+      "status": "uploaded",
+      "county": "Loudoun",
+      "meeting_id": 38,
+      "facility_id": 49,
+      "source": "YouTube",
+      "title": "PEC Virtual Community Meeting on Data Centers + Energy Infrastructure in Loudoun"
+    }
+  ],
+  "summary": {
+    "pdfs_uploaded": 134,
+    "pdfs_existing": 0,
+    "pdfs_failed": 0,
+    "transcripts_uploaded": 2,
+    "transcripts_existing": 0,
+    "transcripts_failed": 0
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "corpus_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952",
+  "summary": {
+    "fetched": 8,
+    "unfetchable": 0,
+    "uploaded": 0,
+    "skipped_existing": 8,
+    "failed": 0,
+    "split_uploaded": 0
+  },
+  "corpus_total_after": 226,
+  "uploads": [
+    {
+      "display_name": "PEC_RESOURCE_jlarc-rpt598-vol2-companion",
+      "status": "exists",
+      "source_url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf",
+      "size_bytes": 10148941
+    },
+    {
+      "display_name": "PEC_RESOURCE_li-2023-making-ai-less-thirsty-water",
+      "status": "exists",
+      "source_url": "https://arxiv.org/pdf/2304.03271",
+      "size_bytes": 692291
+    },
+    {
+      "display_name": "PEC_RESOURCE_han-2024-data-center-air-emissions-public-health",
+      "status": "exists",
+      "source_url": "https://arxiv.org/pdf/2412.06288",
+      "size_bytes": 9046296
+    },
+    {
+      "display_name": "PEC_RESOURCE_harvard-eelp-extracting-profits-ratepayer-subsidies",
+      "status": "exists",
+      "source_url": "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf",
+      "size_bytes": 1391770
+    },
+    {
+      "display_name": "PEC_RESOURCE_ieefa-2025-southeast-gas-pipeline-buildout-data-centers",
+      "status": "exists",
+      "source_url": "https://ieefa.org/resources/data-centers-drive-buildout-gas-power-plants-and-pipelines-southeast",
+      "size_bytes": 2461
+    },
+    {
+      "display_name": "PEC_RESOURCE_va-deq-air-permits-database",
+      "status": "exists",
+      "source_url": "https://www.deq.virginia.gov/permits/air/issued-air-permits-for-data-centers",
+      "size_bytes": 2123
+    },
+    {
+      "display_name": "PEC_RESOURCE_environmental-blog-loudoun-emission-fight-2026",
+      "status": "exists",
+      "source_url": "https://www.theenvironmentalblog.org/2026/05/the-data-center-emission-fight-in-loudoun-county-is-the-environmental-battle-that-will-define-how-america-powers-its-digital-future/",
+      "size_bytes": 5512
+    },
+    {
+      "display_name": "PEC_RESOURCE_fauquier-times-2022-tax-revenue-unpredictable",
+      "status": "exists",
+      "source_url": "https://www.fauquier.com/news/predicting-tax-revenue-from-data-centers-challenging/article_4bdff25a-5485-11ed-b40c-43b72641ef61.html",
+      "size_bytes": 15581
+    }
+  ],
+  "unfetchable": []
+}

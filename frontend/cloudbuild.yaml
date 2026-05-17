@@ -1,0 +1,15 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '--build-arg'
+      - 'NEXT_PUBLIC_GOOGLE_MAPS_KEY=${_MAPS_KEY}'
+      - '--build-arg'
+      - 'NEXT_PUBLIC_BACKEND_URL=${_BACKEND_URL}'
+      - '-t'
+      - 'us-east5-docker.pkg.dev/${PROJECT_ID}/hyperscope/frontend:latest'
+      - '.'
+images:
+  - 'us-east5-docker.pkg.dev/${PROJECT_ID}/hyperscope/frontend:latest'
+options:
+  logging: CLOUD_LOGGING_ONLY

@@ -1,0 +1,322 @@
+{
+  "corpus_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952",
+  "uploaded_at": 1779000425,
+  "uploads": [
+    {
+      "display_name": "PWC_CPA2021-00004_PW_Digital_Gateway",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\CPA2021-00004_PW_Digital_Gateway.pdf",
+      "description": "Prince William County public record \u2014 CPA2021-00004 PW Digital Gateway.pdf. Source: https://www.pwcva.gov/assets/2022-09/CPA2021-00004%20PW%20Digital%20Gateway.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-09/CPA2021-00004%20PW%20Digital%20Gateway.pdf",
+        "filename": "CPA2021-00004 PW Digital Gateway.pdf",
+        "anchor_text": "Public Hearing before the Prince William County Planning Commission",
+        "relevance_score": 14,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000351,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_CPA2021-00004_BoCS_Res._No._22-508",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\CPA2021-00004_BoCS_Res._No._22-508.pdf",
+      "description": "Prince William County public record \u2014 CPA2021-00004 BoCS Res._No._22-508.pdf. Source: https://www.pwcva.gov/assets/2023-01/CPA2021-00004%20BoCS%20Res._No._22-508.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2023-01/CPA2021-00004%20BoCS%20Res._No._22-508.pdf",
+        "filename": "CPA2021-00004 BoCS Res._No._22-508.pdf",
+        "anchor_text": "Board of County Supervisors Res. No. 22-508",
+        "relevance_score": 13,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000351,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_Memo_to_PC-_QA_PW_Digital_Gateway_WS_08.19.22_V3_Final",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\Memo_to_PC-_QA_PW_Digital_Gateway_WS_08.19.22_V3_Final.pdf",
+      "description": "Prince William County public record \u2014 Memo to PC- QA PW Digital Gateway WS 08.19.22_V3 Final.pdf. Source: https://www.pwcva.gov/assets/2022-08/Memo%20to%20PC-%20QA%20PW%20Digital%20Gateway%20WS%2008.19.22_V3%20Final.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "uploaded_at": 1779000363,
+      "status": "failed",
+      "error": "('Failed in indexing the RagFile due to: ', {'code': 3, 'message': 'The file size exceeds the maximum allowed file size for upload. Suggest to upload the file to gcs and call ImportRagFile method.'})",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-08/Memo%20to%20PC-%20QA%20PW%20Digital%20Gateway%20WS%2008.19.22_V3%20Final.pdf",
+        "filename": "Memo to PC- QA PW Digital Gateway WS 08.19.22_V3 Final.pdf",
+        "anchor_text": "Responses to Questions from July 20, 2022, Planning Commission Work Session",
+        "relevance_score": 13,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    },
+    {
+      "display_name": "PWC_BOCS_Memo_on_PW_Digital_Gateway_Questions_2022_1011-_Final_Draft",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\BOCS_Memo_on_PW_Digital_Gateway_Questions_2022_1011-_Final_Draft.pdf",
+      "description": "Prince William County public record \u2014 BOCS Memo on PW Digital Gateway Questions 2022_1011- Final Draft.pdf. Source: https://www.pwcva.gov/assets/2022-10/BOCS%20Memo%20on%20PW%20Digital%20Gateway%20Questions%202022_1011-%20Final%20Draft.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-10/BOCS%20Memo%20on%20PW%20Digital%20Gateway%20Questions%202022_1011-%20Final%20Draft.pdf",
+        "filename": "BOCS Memo on PW Digital Gateway Questions 2022_1011- Final Draft.pdf",
+        "anchor_text": "Memo to the Board of County Supervisors on PW Digital Gateway Process and Timelines - October 11, 2022",
+        "relevance_score": 10,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000363,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_BOCS_PH_CPA2021-00004_PWDigitalGateway_2022_1101",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\BOCS_PH_CPA2021-00004_PWDigitalGateway_2022_1101.pdf",
+      "description": "Prince William County public record \u2014 BOCS PH_CPA2021-00004_PWDigitalGateway_2022_1101.pdf. Source: https://www.pwcva.gov/assets/2022-11/BOCS%20PH_CPA2021-00004_PWDigitalGateway_2022_1101.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "uploaded_at": 1779000376,
+      "status": "failed",
+      "error": "('Failed in indexing the RagFile due to: ', {'code': 3, 'message': 'The file size exceeds the maximum allowed file size for upload. Suggest to upload the file to gcs and call ImportRagFile method.'})",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-11/BOCS%20PH_CPA2021-00004_PWDigitalGateway_2022_1101.pdf",
+        "filename": "BOCS PH_CPA2021-00004_PWDigitalGateway_2022_1101.pdf",
+        "anchor_text": "Public Hearing before the Prince William Board of County Supervisors.",
+        "relevance_score": 10,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    },
+    {
+      "display_name": "PWC_Evaluation_Occoquan_Watershed_and_Reservoir_Protection_Overlay_District",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\Evaluation_Occoquan_Watershed_and_Reservoir_Protection_Overlay_District.pdf",
+      "description": "Prince William County public record \u2014 Evaluation Occoquan Watershed and Reservoir Protection Overlay District.pdf. Source: https://www.pwcva.gov/assets/2022-01/Evaluation%20Occoquan%20Watershed%20and%20Reservoir%20Protection%20Overlay%20District.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "uploaded_at": 1779000381,
+      "status": "failed",
+      "error": "('Failed in indexing the RagFile due to: ', {'code': 3, 'message': 'Got error processing file type pdf PDF was invalid or file contains no text pages. If the PDF is valid, consider using the DocAI Layout Parser to extract text from the scanned PDF. processing gs://rag-rental-prod-6cac1ebf-us-east5-t",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-01/Evaluation%20Occoquan%20Watershed%20and%20Reservoir%20Protection%20Overlay%20District.pdf",
+        "filename": "Evaluation Occoquan Watershed and Reservoir Protection Overlay District.pdf",
+        "anchor_text": "Public Works -&nbsp;Memo to the BOCS: Update on Evaluation of the Occoquan Watershed and Reservoir Protection Overlay District - November 22, 2021",
+        "relevance_score": 10,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    },
+    {
+      "display_name": "PWC_Planning_S5_PwDigitalGateway_2022_0923",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\Planning_S5_PwDigitalGateway_2022_0923.pdf",
+      "description": "Prince William County public record \u2014 Planning_S5_PwDigitalGateway_2022_0923.pdf. Source: https://www.pwcva.gov/assets/2022-11/Planning_S5_PwDigitalGateway_2022_0923.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-11/Planning_S5_PwDigitalGateway_2022_0923.pdf",
+        "filename": "Planning_S5_PwDigitalGateway_2022_0923.pdf",
+        "anchor_text": "CPA2021-00004, PW Digital Gateway - 5th Submission",
+        "relevance_score": 9,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000382,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_REZ2022-00032_Proffers_Packet_20231210",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\REZ2022-00032_Proffers_Packet_20231210.pdf",
+      "description": "Prince William County public record \u2014 REZ2022-00032 Proffers Packet 20231210.pdf. Source: https://www.pwcva.gov/assets/2023-12/REZ2022-00032%20Proffers%20Packet%2020231210.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2023-12/REZ2022-00032%20Proffers%20Packet%2020231210.pdf",
+        "filename": "REZ2022-00032 Proffers Packet 20231210.pdf",
+        "anchor_text": "Proffers Dated December 10, 2023",
+        "relevance_score": 9,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000382,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_REZ2022-00033_Proffers_Packet_20231210",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\REZ2022-00033_Proffers_Packet_20231210.pdf",
+      "description": "Prince William County public record \u2014 REZ2022-00033 Proffers Packet 20231210.pdf. Source: https://www.pwcva.gov/assets/2023-12/REZ2022-00033%20Proffers%20Packet%2020231210.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2023-12/REZ2022-00033%20Proffers%20Packet%2020231210.pdf",
+        "filename": "REZ2022-00033 Proffers Packet 20231210.pdf",
+        "anchor_text": "Proffers Dated December 10, 2023",
+        "relevance_score": 9,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000382,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_REZ2022-00036_Proffer_Response_20231211",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\REZ2022-00036_Proffer_Response_20231211.pdf",
+      "description": "Prince William County public record \u2014 REZ2022-00036 Proffer Response 20231211.pdf. Source: https://www.pwcva.gov/assets/2023-12/REZ2022-00036%20Proffer%20Response%2020231211.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2023-12/REZ2022-00036%20Proffer%20Response%2020231211.pdf",
+        "filename": "REZ2022-00036 Proffer Response 20231211.pdf",
+        "anchor_text": "Proffers Dated December 11, 2023",
+        "relevance_score": 9,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000382,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_Groundwater_Study_Proposal",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\Groundwater_Study_Proposal.pdf",
+      "description": "Prince William County public record \u2014 Groundwater Study Proposal.pdf. Source: https://www.pwcva.gov/assets/2022-01/Groundwater%20Study%20Proposal.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "uploaded_at": 1779000393,
+      "status": "failed",
+      "error": "('Failed in indexing the RagFile due to: ', {'code': 3, 'message': 'Got error processing file type pdf PDF was invalid or file contains no text pages. If the PDF is valid, consider using the DocAI Layout Parser to extract text from the scanned PDF. processing gs://rag-rental-prod-6cac1ebf-us-east5-t",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-01/Groundwater%20Study%20Proposal.pdf",
+        "filename": "Groundwater Study Proposal.pdf",
+        "anchor_text": "Public Works -&nbsp;Memo to the BOCS: Groundwater Study Proposal - November 22, 2021",
+        "relevance_score": 8,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    },
+    {
+      "display_name": "PWC_PC_Worksession-PW_Digital_Gateway-2022_0720",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\PC_Worksession-PW_Digital_Gateway-2022_0720.pdf",
+      "description": "Prince William County public record \u2014 PC Worksession-PW Digital Gateway-2022_0720.pdf. Source: https://www.pwcva.gov/assets/2022-07/PC%20Worksession-PW%20Digital%20Gateway-2022_0720.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-07/PC%20Worksession-PW%20Digital%20Gateway-2022_0720.pdf",
+        "filename": "PC Worksession-PW Digital Gateway-2022_0720.pdf",
+        "anchor_text": "Power Point Presentation",
+        "relevance_score": 8,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000393,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_PW_Digital_Gateway_Draft_Plan",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\PW_Digital_Gateway_Draft_Plan.pdf",
+      "description": "Prince William County public record \u2014 PW Digital Gateway Draft Plan.pdf. Source: https://www.pwcva.gov/assets/2022-07/PW%20Digital%20Gateway%20Draft%20Plan.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-07/PW%20Digital%20Gateway%20Draft%20Plan.pdf",
+        "filename": "PW Digital Gateway Draft Plan.pdf",
+        "anchor_text": "Draft Plan&nbsp;- 1st Version - July 7, 2022",
+        "relevance_score": 7,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000393,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_Applicant_Response_Planning_Commission_Questions_Letter_8.9.22_0",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\Applicant_Response_Planning_Commission_Questions_Letter_8.9.22_0.pdf",
+      "description": "Prince William County public record \u2014 Applicant Response Planning Commission Questions Letter 8.9.22_0.pdf. Source: https://www.pwcva.gov/assets/2022-08/Applicant%20Response%20Planning%20Commission%20Questions%20Letter%208.9.22_0.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "uploaded_at": 1779000407,
+      "status": "failed",
+      "error": "('Failed in indexing the RagFile due to: ', {'code': 3, 'message': 'The file size exceeds the maximum allowed file size for upload. Suggest to upload the file to gcs and call ImportRagFile method.'})",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-08/Applicant%20Response%20Planning%20Commission%20Questions%20Letter%208.9.22_0.pdf",
+        "filename": "Applicant Response Planning Commission Questions Letter 8.9.22_0.pdf",
+        "anchor_text": "Applicant Response to Planning Commission Questions - August 9, 2022",
+        "relevance_score": 6,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    },
+    {
+      "display_name": "PWC_Digital_Gateway_Cultural_Resources_Comments",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\granicus_pwc\\Digital_Gateway_Cultural_Resources_Comments.pdf",
+      "description": "Prince William County public record \u2014 Digital Gateway Cultural Resources Comments.pdf. Source: https://www.pwcva.gov/assets/2022-01/Digital%20Gateway%20Cultural%20Resources%20Comments.pdf. Topic: PW Digital Gateway CPA / data center zoning.",
+      "metadata": {
+        "source_url": "https://www.pwcva.gov/assets/2022-01/Digital%20Gateway%20Cultural%20Resources%20Comments.pdf",
+        "filename": "Digital Gateway Cultural Resources Comments.pdf",
+        "anchor_text": "Digital Gateway Cultural Resources Comments",
+        "relevance_score": 6,
+        "category": "pwc_granicus",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000408,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_transcript_52_LIVE_Data_center_town_hall_in_Prince_William_County__FOX_5_DC",
+      "rag_file_name": null,
+      "source_path": "data\\cache\\pwc_transcripts\\PWC_transcript_52_LIVE_Data_center_town_hall_in_Prince_William_County__FOX_5_DC.txt",
+      "description": "Re-attributed PWC meeting transcript \u2014 'LIVE: Data center town hall in Prince William County | FOX 5 DC' (meeting_id=52, date=2024-01-01, youtube=https://www.youtube.com/watch?v=fMUsYR4Rl9s). Facility: AWS Manassas Tract South (PW Digital Gateway South), facility_id=82.",
+      "metadata": {
+        "source_url": "https://www.youtube.com/watch?v=fMUsYR4Rl9s",
+        "meeting_id": 52,
+        "title": "LIVE: Data center town hall in Prince William County | FOX 5 DC",
+        "meeting_date": "2024-01-01",
+        "category": "pwc_transcript",
+        "facility_id": 82,
+        "county": "Prince William"
+      },
+      "uploaded_at": 1779000408,
+      "status": "skipped_existing"
+    },
+    {
+      "display_name": "PWC_transcript_53_Listening_Session_PW_Digital_Gateway_CPA_Virtual",
+      "rag_file_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699965077044062917",
+      "source_path": "data\\cache\\pwc_transcripts\\PWC_transcript_53_Listening_Session_PW_Digital_Gateway_CPA_Virtual.txt",
+      "description": "Re-attributed PWC meeting transcript \u2014 'Listening Session: PW Digital Gateway CPA (Virtual)' (meeting_id=53, date=2024-01-01, youtube=https://www.youtube.com/watch?v=fCWqQwWGHW4). Facility: AWS Manassas Tract South (PW Digital Gateway South), facility_id=82.",
+      "uploaded_at": 1779000417,
+      "status": "uploaded",
+      "metadata": {
+        "source_url": "https://www.youtube.com/watch?v=fCWqQwWGHW4",
+        "meeting_id": 53,
+        "title": "Listening Session: PW Digital Gateway CPA (Virtual)",
+        "meeting_date": "2024-01-01",
+        "category": "pwc_transcript",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    },
+    {
+      "display_name": "PWC_transcript_58_The_DMV_Fights_Back_Regional_Resistance_Against_Data_Center_Expansion",
+      "rag_file_name": "projects/rocketrite-hackathon/locations/us-east5/ragCorpora/2305843009213693952/ragFiles/5699965151057507339",
+      "source_path": "data\\cache\\pwc_transcripts\\PWC_transcript_58_The_DMV_Fights_Back_Regional_Resistance_Against_Data_Center_Expansion.txt",
+      "description": "Re-attributed PWC meeting transcript \u2014 'The DMV Fights Back: Regional Resistance Against Data Center Expansion' (meeting_id=58, date=2024-01-01, youtube=https://www.youtube.com/watch?v=_Igpu_SpYcY). Facility: AWS Manassas Tract South (PW Digital Gateway South), facility_id=82.",
+      "uploaded_at": 1779000424,
+      "status": "uploaded",
+      "metadata": {
+        "source_url": "https://www.youtube.com/watch?v=_Igpu_SpYcY",
+        "meeting_id": 58,
+        "title": "The DMV Fights Back: Regional Resistance Against Data Center Expansion",
+        "meeting_date": "2024-01-01",
+        "category": "pwc_transcript",
+        "facility_id": 82,
+        "county": "Prince William"
+      }
+    }
+  ],
+  "counts": {
+    "uploaded": 2,
+    "skipped_existing": 11,
+    "failed": 5
+  }
+}

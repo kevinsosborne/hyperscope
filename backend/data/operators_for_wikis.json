@@ -1,0 +1,1150 @@
+[
+  {
+    "id": 13,
+    "name": "DataBank",
+    "slug": "databank",
+    "parent_company": "DigitalBridge",
+    "is_hyperscaler": 0,
+    "gni_total": 67,
+    "n_facilities": 4,
+    "total_mw": 84.0,
+    "counties": [
+      "Albemarle",
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "DataBank LDN2 Ashburn",
+        "county": "Loudoun",
+        "mw": 30.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "DataBank IAD7 Manassas",
+        "county": "Prince William",
+        "mw": 24.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "DataBank LDN1 Ashburn",
+        "county": "Loudoun",
+        "mw": 22.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "DataBank Charlottesville",
+        "county": "Albemarle",
+        "mw": 8.0,
+        "year": 2019,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "STACK Infrastructure",
+    "slug": "stack",
+    "parent_company": "IPI Partners",
+    "is_hyperscaler": 0,
+    "gni_total": 65,
+    "n_facilities": 5,
+    "total_mw": 264.0,
+    "counties": [
+      "Loudoun",
+      "Prince William",
+      "Stafford"
+    ],
+    "facilities": [
+      {
+        "name": "Stack Manassas SDC1",
+        "county": "Prince William",
+        "mw": 72.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "STACK Sterling SDC2",
+        "county": "Loudoun",
+        "mw": 60.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "STACK ASH02 Ashburn",
+        "county": "Loudoun",
+        "mw": 48.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "STACK Stafford SDC1",
+        "county": "Stafford",
+        "mw": 48.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "STACK ASH01 Ashburn",
+        "county": "Loudoun",
+        "mw": 36.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Aligned Data Centers",
+    "slug": "aligned",
+    "parent_company": "Macquarie",
+    "is_hyperscaler": 0,
+    "gni_total": 63,
+    "n_facilities": 3,
+    "total_mw": 252.0,
+    "counties": [
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "Aligned ABX-02 Ashburn",
+        "county": "Loudoun",
+        "mw": 96.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Aligned Gainesville GVL-01",
+        "county": "Prince William",
+        "mw": 84.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Aligned ABX-01 Ashburn",
+        "county": "Loudoun",
+        "mw": 72.0,
+        "year": 2021,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Amazon Web Services",
+    "slug": "aws",
+    "parent_company": "Amazon",
+    "is_hyperscaler": 1,
+    "gni_total": 62,
+    "n_facilities": 11,
+    "total_mw": 1536.0,
+    "counties": [
+      "Fauquier",
+      "Henrico",
+      "Loudoun",
+      "Prince William",
+      "Spotsylvania"
+    ],
+    "facilities": [
+      {
+        "name": "AWS US-East-1 (Ashburn)",
+        "county": "Loudoun",
+        "mw": 300.0,
+        "year": 2006,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "AWS Manassas Tract South (PW Digital Gateway)",
+        "county": "Prince William",
+        "mw": 240.0,
+        "year": 2025,
+        "n_concerns": 10,
+        "has_brief": true
+      },
+      {
+        "name": "AWS Manassas (PW Digital Gateway North)",
+        "county": "Prince William",
+        "mw": 180.0,
+        "year": 2024,
+        "n_concerns": 13,
+        "has_brief": true
+      },
+      {
+        "name": "AWS Loudoun Tech Center",
+        "county": "Loudoun",
+        "mw": 130.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Amazon Henrico AVA-RIC1",
+        "county": "Henrico",
+        "mw": 120.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Amazon Spotsylvania DC2",
+        "county": "Spotsylvania",
+        "mw": 120.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "AWS Sterling Campus",
+        "county": "Loudoun",
+        "mw": 110.0,
+        "year": 2019,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "AWS Ashburn AVA12",
+        "county": "Loudoun",
+        "mw": 96.0,
+        "year": 2023,
+        "n_concerns": 25,
+        "has_brief": true
+      },
+      {
+        "name": "AWS Ashburn AVA8",
+        "county": "Loudoun",
+        "mw": 80.0,
+        "year": 2022,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Amazon Spotsylvania DC1",
+        "county": "Spotsylvania",
+        "mw": 80.0,
+        "year": 2024,
+        "n_concerns": 6,
+        "has_brief": true
+      },
+      {
+        "name": "Amazon Fauquier (proposed)",
+        "county": "Fauquier",
+        "mw": 80.0,
+        "year": 2026,
+        "n_concerns": 31,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "EdgeConneX",
+    "slug": "edgeconnex",
+    "parent_company": "EQT",
+    "is_hyperscaler": 0,
+    "gni_total": 62,
+    "n_facilities": 2,
+    "total_mw": 66.0,
+    "counties": [
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "EdgeConneX Manassas EDC-MIA",
+        "county": "Prince William",
+        "mw": 48.0,
+        "year": 2021,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "EdgeConneX Loudoun EDC-01",
+        "county": "Loudoun",
+        "mw": 18.0,
+        "year": 2019,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Vantage Data Centers",
+    "slug": "vantage",
+    "parent_company": "DigitalBridge",
+    "is_hyperscaler": 0,
+    "gni_total": 61,
+    "n_facilities": 5,
+    "total_mw": 748.0,
+    "counties": [
+      "Loudoun",
+      "Prince William",
+      "Stafford"
+    ],
+    "facilities": [
+      {
+        "name": "Vantage VA2 Ashburn",
+        "county": "Loudoun",
+        "mw": 192.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Vantage VA1 Ashburn",
+        "county": "Loudoun",
+        "mw": 176.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Vantage Manassas VA3",
+        "county": "Prince William",
+        "mw": 144.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Vantage Leesburg VA-LV1",
+        "county": "Loudoun",
+        "mw": 140.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Vantage Stafford VA4",
+        "county": "Stafford",
+        "mw": 96.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "QTS",
+    "slug": "qts",
+    "parent_company": "Blackstone",
+    "is_hyperscaler": 0,
+    "gni_total": 59,
+    "n_facilities": 7,
+    "total_mw": 820.0,
+    "counties": [
+      "Fairfax",
+      "Henrico",
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "QTS Manassas DC2",
+        "county": "Prince William",
+        "mw": 160.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "QTS Ashburn DC1",
+        "county": "Loudoun",
+        "mw": 152.0,
+        "year": 2019,
+        "n_concerns": 4,
+        "has_brief": true
+      },
+      {
+        "name": "QTS Manassas DC1",
+        "county": "Prince William",
+        "mw": 130.0,
+        "year": 2022,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "QTS Richmond Phase 2",
+        "county": "Henrico",
+        "mw": 130.0,
+        "year": 2021,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "QTS Ashburn DC2",
+        "county": "Loudoun",
+        "mw": 120.0,
+        "year": 2022,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "QTS Richmond",
+        "county": "Henrico",
+        "mw": 110.0,
+        "year": 2014,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "QTS Reston",
+        "county": "Fairfax",
+        "mw": 18.0,
+        "year": 2013,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Sabey Data Centers",
+    "slug": "sabey",
+    "parent_company": "Sabey Corp",
+    "is_hyperscaler": 0,
+    "gni_total": 59,
+    "n_facilities": 3,
+    "total_mw": 72.0,
+    "counties": [
+      "Fairfax",
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "Sabey Sterling S2",
+        "county": "Loudoun",
+        "mw": 30.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Sabey Ashburn S1",
+        "county": "Loudoun",
+        "mw": 24.0,
+        "year": 2019,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Sabey Chantilly",
+        "county": "Fairfax",
+        "mw": 18.0,
+        "year": 2017,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "CloudHQ",
+    "slug": "cloudhq",
+    "parent_company": "NA",
+    "is_hyperscaler": 0,
+    "gni_total": 59,
+    "n_facilities": 4,
+    "total_mw": 670.0,
+    "counties": [
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "CloudHQ Leesburg LEH1",
+        "county": "Loudoun",
+        "mw": 200.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CloudHQ Gainesville GVL1",
+        "county": "Prince William",
+        "mw": 180.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CloudHQ ABX2 Ashburn",
+        "county": "Loudoun",
+        "mw": 160.0,
+        "year": 2022,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CloudHQ ABX1 Ashburn",
+        "county": "Loudoun",
+        "mw": 130.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Google",
+    "slug": "google",
+    "parent_company": "Alphabet",
+    "is_hyperscaler": 1,
+    "gni_total": 58,
+    "n_facilities": 2,
+    "total_mw": 300.0,
+    "counties": [
+      "Caroline",
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "Google Loudoun VA1",
+        "county": "Loudoun",
+        "mw": 180.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Google New Albany VA",
+        "county": "Caroline",
+        "mw": 120.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Equinix",
+    "slug": "equinix",
+    "parent_company": "Equinix Inc",
+    "is_hyperscaler": 0,
+    "gni_total": 58,
+    "n_facilities": 13,
+    "total_mw": 370.0,
+    "counties": [
+      "Fairfax",
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "Equinix DC10/11/12 Ashburn",
+        "county": "Loudoun",
+        "mw": 85.0,
+        "year": 2014,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC22 Ashburn",
+        "county": "Loudoun",
+        "mw": 44.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC21 Ashburn",
+        "county": "Loudoun",
+        "mw": 37.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC15 Ashburn",
+        "county": "Loudoun",
+        "mw": 32.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC6 Ashburn",
+        "county": "Loudoun",
+        "mw": 28.0,
+        "year": 2012,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC5 Ashburn",
+        "county": "Loudoun",
+        "mw": 26.0,
+        "year": 2010,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC4 Ashburn",
+        "county": "Loudoun",
+        "mw": 22.0,
+        "year": 2008,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC8 Reston",
+        "county": "Fairfax",
+        "mw": 22.0,
+        "year": 2010,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC3 Ashburn",
+        "county": "Loudoun",
+        "mw": 20.0,
+        "year": 2005,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC2 Ashburn",
+        "county": "Loudoun",
+        "mw": 18.0,
+        "year": 2003,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC1 Ashburn",
+        "county": "Loudoun",
+        "mw": 14.0,
+        "year": 2000,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Equinix DC1 Vienna",
+        "county": "Fairfax",
+        "mw": 12.0,
+        "year": 2001,
+        "n_concerns": 25,
+        "has_brief": true
+      },
+      {
+        "name": "AOL/Equinix Reston DC2",
+        "county": "Fairfax",
+        "mw": 10.0,
+        "year": 2003,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Coresite",
+    "slug": "coresite",
+    "parent_company": "American Tower",
+    "is_hyperscaler": 0,
+    "gni_total": 58,
+    "n_facilities": 3,
+    "total_mw": 52.0,
+    "counties": [
+      "Fairfax",
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "Coresite VA2 Reston",
+        "county": "Loudoun",
+        "mw": 22.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Coresite VA1 Reston",
+        "county": "Loudoun",
+        "mw": 18.0,
+        "year": 2015,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Coresite Reston VA3",
+        "county": "Fairfax",
+        "mw": 12.0,
+        "year": 2014,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "parent_company": "Microsoft",
+    "is_hyperscaler": 1,
+    "gni_total": 57,
+    "n_facilities": 7,
+    "total_mw": 1310.0,
+    "counties": [
+      "Caroline",
+      "Fauquier",
+      "Loudoun",
+      "Mecklenburg"
+    ],
+    "facilities": [
+      {
+        "name": "Microsoft Mecklenburg Phase 4",
+        "county": "Mecklenburg",
+        "mw": 240.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Microsoft Boydton Expansion",
+        "county": "Mecklenburg",
+        "mw": 210.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Microsoft Loudoun (Bluemont)",
+        "county": "Loudoun",
+        "mw": 200.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Microsoft Boydton DC1",
+        "county": "Mecklenburg",
+        "mw": 200.0,
+        "year": 2010,
+        "n_concerns": 5,
+        "has_brief": true
+      },
+      {
+        "name": "Microsoft Caroline (planned)",
+        "county": "Caroline",
+        "mw": 180.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Microsoft Mecklenburg Phase 2",
+        "county": "Mecklenburg",
+        "mw": 160.0,
+        "year": 2017,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Microsoft Bealeton (proposed)",
+        "county": "Fauquier",
+        "mw": 120.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Meta",
+    "slug": "meta",
+    "parent_company": "Meta Platforms",
+    "is_hyperscaler": 1,
+    "gni_total": 57,
+    "n_facilities": 3,
+    "total_mw": 620.0,
+    "counties": [
+      "Henrico",
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "Meta Henrico DC2",
+        "county": "Henrico",
+        "mw": 220.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Meta Loudoun MTL1",
+        "county": "Loudoun",
+        "mw": 210.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Meta Henrico DC1",
+        "county": "Henrico",
+        "mw": 190.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Compass Datacenters",
+    "slug": "compass",
+    "parent_company": "Brookfield",
+    "is_hyperscaler": 0,
+    "gni_total": 57,
+    "n_facilities": 5,
+    "total_mw": 524.0,
+    "counties": [
+      "Loudoun",
+      "Prince William",
+      "Spotsylvania"
+    ],
+    "facilities": [
+      {
+        "name": "Compass Spotsylvania (planned)",
+        "county": "Spotsylvania",
+        "mw": 180.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Compass Gainesville",
+        "county": "Prince William",
+        "mw": 120.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Compass Loudoun CDL1",
+        "county": "Loudoun",
+        "mw": 84.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Compass Manassas DC2",
+        "county": "Prince William",
+        "mw": 80.0,
+        "year": 2025,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Compass Manassas DC1",
+        "county": "Prince William",
+        "mw": 60.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Iron Mountain",
+    "slug": "iron-mountain",
+    "parent_company": "Iron Mountain Inc",
+    "is_hyperscaler": 0,
+    "gni_total": 57,
+    "n_facilities": 6,
+    "total_mw": 137.0,
+    "counties": [
+      "Fairfax",
+      "Henrico",
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "Iron Mountain VA-3 Manassas",
+        "county": "Prince William",
+        "mw": 36.0,
+        "year": 2021,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Iron Mountain VA-1 Manassas",
+        "county": "Prince William",
+        "mw": 27.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Iron Mountain Richmond VA-RM1",
+        "county": "Henrico",
+        "mw": 22.0,
+        "year": 2019,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Iron Mountain VA-2 Manassas",
+        "county": "Loudoun",
+        "mw": 20.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Iron Mountain Boyers VA-IR2",
+        "county": "Henrico",
+        "mw": 18.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Iron Mountain Vienna VA-VA9",
+        "county": "Fairfax",
+        "mw": 14.0,
+        "year": 2015,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "NTT",
+    "slug": "ntt",
+    "parent_company": "NTT Group",
+    "is_hyperscaler": 0,
+    "gni_total": 56,
+    "n_facilities": 3,
+    "total_mw": 162.0,
+    "counties": [
+      "Fairfax",
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "NTT VA2 Ashburn",
+        "county": "Loudoun",
+        "mw": 78.0,
+        "year": 2023,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "NTT VA1 Ashburn",
+        "county": "Loudoun",
+        "mw": 64.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "NTT Herndon",
+        "county": "Fairfax",
+        "mw": 20.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Digital Realty",
+    "slug": "digital-realty",
+    "parent_company": "Digital Realty Trust",
+    "is_hyperscaler": 0,
+    "gni_total": 55,
+    "n_facilities": 9,
+    "total_mw": 645.0,
+    "counties": [
+      "Fairfax",
+      "Loudoun",
+      "Prince William"
+    ],
+    "facilities": [
+      {
+        "name": "Digital Realty ACC11 Ashburn",
+        "county": "Loudoun",
+        "mw": 125.0,
+        "year": 2024,
+        "n_concerns": 5,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty Manassas DR-VA9",
+        "county": "Prince William",
+        "mw": 110.0,
+        "year": 2024,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty ACC9 Ashburn",
+        "county": "Loudoun",
+        "mw": 100.0,
+        "year": 2020,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty ACC7 Ashburn",
+        "county": "Loudoun",
+        "mw": 86.0,
+        "year": 2017,
+        "n_concerns": 25,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty ACC5 Ashburn",
+        "county": "Loudoun",
+        "mw": 72.0,
+        "year": 2014,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty ACC4 Ashburn",
+        "county": "Loudoun",
+        "mw": 60.0,
+        "year": 2011,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty Chantilly",
+        "county": "Fairfax",
+        "mw": 36.0,
+        "year": 2012,
+        "n_concerns": 7,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty ACC2 Ashburn",
+        "county": "Loudoun",
+        "mw": 28.0,
+        "year": 2007,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Digital Realty Reston",
+        "county": "Fairfax",
+        "mw": 28.0,
+        "year": 2008,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Other",
+    "slug": "other",
+    "parent_company": "Various",
+    "is_hyperscaler": 0,
+    "gni_total": 54,
+    "n_facilities": 2,
+    "total_mw": 540.0,
+    "counties": [
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "Yondr Ashburn (planned)",
+        "county": "Loudoun",
+        "mw": 300.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "Yondr Leesburg (planned)",
+        "county": "Loudoun",
+        "mw": 240.0,
+        "year": 2026,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "CyrusOne",
+    "slug": "cyrusone",
+    "parent_company": "KKR",
+    "is_hyperscaler": 0,
+    "gni_total": 49,
+    "n_facilities": 5,
+    "total_mw": 250.0,
+    "counties": [
+      "Loudoun"
+    ],
+    "facilities": [
+      {
+        "name": "CyrusOne Sterling VII",
+        "county": "Loudoun",
+        "mw": 72.0,
+        "year": 2022,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CyrusOne Sterling V",
+        "county": "Loudoun",
+        "mw": 60.0,
+        "year": 2019,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CyrusOne Sterling III",
+        "county": "Loudoun",
+        "mw": 48.0,
+        "year": 2018,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CyrusOne Sterling II",
+        "county": "Loudoun",
+        "mw": 40.0,
+        "year": 2016,
+        "n_concerns": 0,
+        "has_brief": true
+      },
+      {
+        "name": "CyrusOne Sterling I",
+        "county": "Loudoun",
+        "mw": 30.0,
+        "year": 2014,
+        "n_concerns": 0,
+        "has_brief": true
+      }
+    ]
+  }
+]

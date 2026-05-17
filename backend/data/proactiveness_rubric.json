@@ -1,0 +1,211 @@
+{
+  "_meta": {
+    "title": "Hyperscope Data-Center Ordinance Proactiveness Rubric — Virginia",
+    "version": "1.0",
+    "authored_by": "Claude Opus 4.7 (1M context)",
+    "authored_on": "2026-05-16",
+    "intended_use": "Score each county data-center ordinance on how strongly it protects residents and the public interest. Designed for citizen-facing transparency, not industry-facing compliance evaluation. Built to be defensible if a county pushes back: every criterion ties to a primary source.",
+    "scoring_model": "Per-axis 1-5 (where 5 = best practice fully codified, 1 = silent or counter-protective). Axis weights sum to 100. Composite = sum(axis_score * weight) / 5, producing 0-100 'Proactiveness Score'.",
+    "primary_sources": [
+      {"id": "sierra_local", "label": "Sierra Club Virginia — Local Guidelines for Data Centers", "url": "https://www.sierraclub.org/virginia/local-guidelines-data-centers"},
+      {"id": "sierra_unconstrained", "label": "Sierra Club Virginia — Unconstrained Demand: Virginia's Data Center Expansion and Its Impacts", "url": "https://img.vasierra.club/UnconstrainedDemand_SinglePage.pdf"},
+      {"id": "vaco_loudoun", "label": "Ashburn (Loudoun) Data Center Growth and Energy Constraints White Paper — Supervisor Mike Turner, Oct 20 2025 (distributed via VACo)", "url": "https://www.vaco.org/wp-content/uploads/2025/11/Loudoun-County-Data-VERY-SHORT-Center-Brief-Oct-20-2025.pdf"},
+      {"id": "jlarc_2024", "label": "JLARC Data Centers in Virginia 2024 (Report 598)", "url": "https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf"},
+      {"id": "richmond_libguide", "label": "University of Richmond — Virginia Data Centers Research Guide", "url": "https://libguides.richmond.edu/datacenters/virginiadatacenters"},
+      {"id": "scc_pur_2024_00046", "label": "VA SCC Large-User Rate Class Order, PUR-2024-00046 (effective 2027-01-01)", "url": "https://scc.virginia.gov/case/PUR-2024-00046"}
+    ],
+    "weight_total_check": 100
+  },
+  "axes": [
+    {
+      "axis_id": "discretionary_review",
+      "name": "Discretionary Review (no by-right)",
+      "weight": 15,
+      "description": "Whether the ordinance forces every new data center through a discretionary approval process (Special Use Permit, Special Exception, or rezoning) with a noticed public hearing — versus allowing 'by-right' construction with only administrative site-plan review. By-right approval strips citizens of meaningful input on million-square-foot industrial facilities. Sierra Club and Mike Turner (Loudoun) both flag this as the single most important local-control lever.",
+      "citizen_relevance": "Determines whether you can speak at a public hearing before a data center the size of a Walmart goes up next to your neighborhood, or whether the county can permit it without telling you.",
+      "sources": [
+        {"id": "sierra_local", "quote": "Remove data centers and substations as a 'by right' uses in local ordinances"},
+        {"id": "vaco_loudoun", "quote": "Never allow 'by right' data center development; require local jurisdiction approval."},
+        {"id": "sierra_unconstrained", "quote": "End 'by-right' approvals for data centers to ensure a public process and adherence to higher development and performance standards."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "All new data centers AND substations require Special Use Permit / Special Exception with noticed public hearings before Planning Commission AND Board of Supervisors. No size threshold below which by-right kicks in. Grandfathering narrowly tailored.", "required_in_ordinance": "Explicit removal of data centers and substations from by-right permitted-use tables in every zoning district; SUP/SE listed as the only path."},
+        {"level": 4, "signal": "Special Exception required for all new data centers, but substations or expansions of existing facilities remain by-right.", "required_in_ordinance": "SE required for data centers, but substation/accessory-use carve-outs persist."},
+        {"level": 3, "signal": "Special Exception required for data centers above a size threshold (e.g., >50,000 sq ft or >50 MW). Smaller facilities by-right.", "required_in_ordinance": "Mixed regime with a size or MW trigger."},
+        {"level": 2, "signal": "Data centers permitted by-right in industrial/overlay zones; SE only outside those zones.", "required_in_ordinance": "By-right zoning with overlay-district carve-out."},
+        {"level": 1, "signal": "All data centers permitted by-right with only administrative site-plan review; no public hearing required.", "required_in_ordinance": "Silent or permits-by-right everywhere."}
+      ]
+    },
+    {
+      "axis_id": "noise_limits",
+      "name": "Noise Limits + Independent Verification",
+      "weight": 12,
+      "description": "Whether the ordinance sets an enforceable dBA limit at the property line of the sending parcel, requires both pre-construction acoustic modeling AND post-construction field measurement, and explicitly covers low-frequency noise (the cooling-system 'hum' that residents most commonly report). Sierra Club emphasizes that 'merely requiring sound modeling and studies does not protect those impacted' — penalties must follow.",
+      "citizen_relevance": "Determines whether you'll be able to sleep with your windows open after a data center opens next door. The cooling fans and chillers run 24/7 and are a different sound profile than highway noise.",
+      "sources": [
+        {"id": "vaco_loudoun", "quote": "Max of 55 Db at the sending property line. Conduct a pre- and post-construction professional noise study. Include both perceived noise and low frequency noise."},
+        {"id": "sierra_local", "quote": "Generator maintenance and cooling equipment cannot exceed the residential noise threshold at any time. Back-up generators from any power source must be included in the county noise ordinances. Penalties should be harsh so as to reduce the incentive to 'pay to play.'"},
+        {"id": "sierra_unconstrained", "quote": "Strengthen noise ordinances to ensure that nearby residents and businesses are protected from the 24/7 noise levels and unique hum from nearby data centers — merely requiring sound modeling and studies does not protect those impacted."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Hard dBA limit at sending property line (e.g., 55 dBA daytime / 50 dBA nighttime, matching VACo/Loudoun white-paper recommendation); covers low-frequency noise (C-weighted or octave-band); requires BOTH pre-construction model AND post-construction field measurement by independent acoustician; explicit financial penalties for exceedance; backup generators explicitly covered.", "required_in_ordinance": "Specific dBA threshold, LFN provision, dual study requirement, penalty schedule, generator coverage."},
+        {"level": 4, "signal": "Hard dBA limit at property line and pre/post study requirement, but no LFN provision OR no penalty schedule.", "required_in_ordinance": "Quantitative limit + dual study but missing one of LFN or penalties."},
+        {"level": 3, "signal": "Hard dBA limit referenced but tied to county-wide noise ordinance designed for general nuisance; only modeling required (no post-construction verification).", "required_in_ordinance": "General noise ordinance applied without data-center-specific calibration."},
+        {"level": 2, "signal": "Acoustic study required but no enforceable dBA threshold; 'reasonable' or 'compatible' language only.", "required_in_ordinance": "Study mandate without numeric limit."},
+        {"level": 1, "signal": "Ordinance silent on noise OR delegates entirely to state DEQ.", "required_in_ordinance": "No data-center-specific noise standard."}
+      ]
+    },
+    {
+      "axis_id": "setbacks_buffers",
+      "name": "Setbacks + Buffers from Sensitive Uses",
+      "weight": 12,
+      "description": "Distance the ordinance requires between data-center buildings (and substations) and residential property lines, schools, hospitals, parks, battlefields, and historic districts. Sierra Club anchors at 500 ft minimum; VACo/Loudoun white paper recommends 500 ft minimum / 1,000 ft preferred; Sierra Club further specifies substations should be at least 1 mile from sensitive uses. Buffers should include mature-tree screening.",
+      "citizen_relevance": "Determines how close a data center building or substation can sit to your house, your child's school, or a battlefield. Closer = more noise, more light, more visual impact, more pollution exposure.",
+      "sources": [
+        {"id": "sierra_local", "quote": "Buffers of at least 500 feet should be required. Substations should be located no less than a mile from residential neighborhoods, schools, hospitals and public spaces."},
+        {"id": "vaco_loudoun", "quote": "500' minimum setback from residential; 1,000' preferred."},
+        {"id": "sierra_local", "quote": "Industrial equipment...and infrastructure (substations) should be fenced and buffered by mature trees. Existing tree canopy be preserved...large trees planted along the perimeter."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "≥1,000 ft setback from residential, schools, hospitals; ≥1 mile setback for substations from sensitive uses; mature-tree buffer (not just sapling row) preserved or planted along perimeter; setbacks from battlefields and historic districts explicitly named.", "required_in_ordinance": "Setback table specifying ≥1,000 ft + 1 mi substation rule + tree preservation language."},
+        {"level": 4, "signal": "≥500 ft setback from residential per VACo/Sierra minimum; substation setback ≥1 mi; mature tree buffer required.", "required_in_ordinance": "500-1,000 ft setback regime + substation distance + buffer."},
+        {"level": 3, "signal": "200-499 ft setback from residential, no specific substation rule beyond utility-easement defaults.", "required_in_ordinance": "Mid-range setback typical of post-2024 NoVA ordinances."},
+        {"level": 2, "signal": "100-199 ft setback or building-code default; no buffer beyond sapling screening.", "required_in_ordinance": "Minimal setback regime."},
+        {"level": 1, "signal": "Less than 100 ft setback OR ordinance silent on data-center setbacks; buildings can sit at the property line.", "required_in_ordinance": "Silent or matches generic industrial setback."}
+      ]
+    },
+    {
+      "axis_id": "water_disclosure_protection",
+      "name": "Water Use Disclosure, Caps + Drought Priority",
+      "weight": 11,
+      "description": "Whether the ordinance requires the applicant to publicly disclose anticipated water demand BEFORE approval, conduct a hydrogeologic study, designate drinking water as priority during drought, prohibit cooling-system discharge into wastewater systems, and place water-infrastructure costs on the developer rather than ratepayers. JLARC and Sierra Club both document that current Virginia data centers operate 'without disclosing consumption.'",
+      "citizen_relevance": "Determines whether the wells in your neighborhood or your county's reservoir can support a facility that may use 5+ million gallons/day, and whether your water bill or your drinking water during drought is at risk.",
+      "sources": [
+        {"id": "sierra_local", "quote": "Water impact studies should be performed before CP/CPA and RZ approvals and made public. Hydrogeologic studies be conducted to evaluate the impact on groundwater. Water should be recycled or reclaimed and should neither deplete nor imperil surface or groundwater. Drinking water should be designated as a priority use during drought conditions. Avoid cooling system discharge into the wastewater system. Water infrastructure costs should primarily be borne by the data center developer."},
+        {"id": "sierra_unconstrained", "quote": "During the local approval process (by-right or rezoning or special exception), make public the amount of water a data center or data center campus will need, the anticipated impact on water quality and who will pay for any associated infrastructure. Each data center or data center campus should report quarterly on its water usage and that information should be made public."},
+        {"id": "jlarc_2024", "quote": "Recommended state-level standards for water use, noise, and tax incentive transparency."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Pre-approval water-impact AND hydrogeologic study, both made public; absolute per-MW-day or per-campus water cap; drought-priority clause; cooling-system discharge into wastewater explicitly prohibited; developer pays water-infrastructure costs; quarterly public reporting after operation begins.", "required_in_ordinance": "All six elements codified."},
+        {"level": 4, "signal": "Pre-approval water-impact study + drought-priority language + developer-paid water infrastructure; no per-MW cap or quarterly reporting.", "required_in_ordinance": "Four of six elements."},
+        {"level": 3, "signal": "Water-impact study required at application; results filed with planning department but not necessarily public.", "required_in_ordinance": "Disclosure mandate without consumption cap."},
+        {"level": 2, "signal": "Generic 'adequate utility capacity' findings only; no data-center-specific water analysis.", "required_in_ordinance": "Boilerplate utility findings."},
+        {"level": 1, "signal": "Ordinance silent on water use disclosure or caps.", "required_in_ordinance": "No water-specific provisions."}
+      ]
+    },
+    {
+      "axis_id": "backup_generators",
+      "name": "Backup-Generator Emissions Controls",
+      "weight": 10,
+      "description": "Whether the ordinance requires Tier IV generators (or better — battery energy storage, fuel cells), restricts diesel fuel deliveries to non-peak hours and safe ingress routes, places generators at maximum distance from residential, and requires cumulative-impact analysis when multiple campuses share an airshed. Sierra Club documents 8,910 generators approved in VA — 'nearly all of them being cheap, highly polluting Tier 2 models.'",
+      "citizen_relevance": "Determines what you'll breathe when generators run during testing (up to 500 hrs/yr permitted) or during a grid outage. Diesel exhaust contains PM2.5 and NOx — both linked to asthma and heart disease.",
+      "sources": [
+        {"id": "sierra_local", "quote": "Avoid the use of unhealthy diesel fuel for back-up generators. Use of best available technology to minimize air pollution from backup generators, such as...Tier IV backup generators. Diesel generators should be located as far from residential development...and environmentally-sensitive areas. Ensure that transportation of that fuel is designed for highly safe ingress."},
+        {"id": "vaco_loudoun", "quote": "Require Tier IV backup generators. If natural gas turbines are used, require Selective Catalytic Reduction (SCR) and the use of ammonia rather than urea as the catalyst. Ensure Tier IV emission standards met. Long Duration Energy Storage backup using graphene rather than lithium."},
+        {"id": "sierra_unconstrained", "quote": "8,910 generators have been approved for Virginia data centers, with nearly all of them being cheap, highly polluting Tier 2 models. DEQ has permitted these generators to run up to 500 hours per year — equivalent to 1.4 hours of daily diesel pollution per generator. The pollution emitted from diesel generators should be evaluated based on their cumulative impacts."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Tier IV or non-diesel (BESS, fuel-cell, SCR-equipped gas turbine) explicitly required by ordinance OR by binding proffer template; generator setback ≥500 ft from any residential or sensitive use; fuel-delivery routes and hours restricted; cumulative-impact disclosure when adjacent campuses share an airshed.", "required_in_ordinance": "Tier IV mandate + setback + delivery restriction + cumulative disclosure."},
+        {"level": 4, "signal": "Tier IV required by proffer template (not codified but routinely proffered); generator setback specified.", "required_in_ordinance": "Tier IV proffer practice + setback language."},
+        {"level": 3, "signal": "Generator emissions language mentions Tier IV as 'encouraged' but defaults to state DEQ permit thresholds.", "required_in_ordinance": "Soft Tier IV language; relies on Title V air permits."},
+        {"level": 2, "signal": "Generator location addressed but emission tier not specified.", "required_in_ordinance": "Setback only, no emissions tier."},
+        {"level": 1, "signal": "Ordinance silent on backup generators; only state DEQ Title V applies.", "required_in_ordinance": "No local generator provision."}
+      ]
+    },
+    {
+      "axis_id": "transparency_reporting",
+      "name": "Transparency: Public Hearings, Applicant Disclosure, Post-Construction Reporting",
+      "weight": 11,
+      "description": "Whether the ordinance requires meaningful public notice (mailing radius, sign posting), full applicant disclosure at the time of application (energy demand, water demand, generator count, expected emissions, owner/parent company structure), and ongoing reporting after operation (annual energy, water, emissions). Sierra Club identifies 'shocking lack of transparency' as the central regulatory failure; JLARC echoes.",
+      "citizen_relevance": "Determines whether you find out about a data center before or after it's approved, and whether you can verify a year later whether the operator actually met the limits they promised.",
+      "sources": [
+        {"id": "sierra_unconstrained", "quote": "Require transparency at the local level: a baseline set of information that is publicly available on energy use, water consumption, diesel generator emissions and total emissions that localities must require of proposed data center developments so that reviews of projects across the state are more consistent and transparent."},
+        {"id": "sierra_local", "quote": "Substantiate renewable energy use of each building with reporting annual requirements. The voluntary sharing of annual facility energy consumption and PUE should be made public. Acoustical and visual impact studies should be conducted before any land use approvals. Decommissioning procedures and plans should be made available before approval."},
+        {"id": "vaco_loudoun", "quote": "Ensure utilities state, in writing, where power will come from and where substations will be located."},
+        {"id": "jlarc_2024", "quote": "Recommended state-level standards for water use, noise, and tax incentive transparency."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Pre-application community meeting required; ≥1,000 ft mailing radius + posted signage; application must disclose MW, gallons/day water, generator count + tier, parent company / ultimate beneficial owner, source utility + substation location; annual public report on actual energy, water, emissions, hours of generator operation.", "required_in_ordinance": "All disclosure + reporting elements codified."},
+        {"level": 4, "signal": "Strong pre-approval disclosure (MW, water, generators) but no annual operating report.", "required_in_ordinance": "Front-end transparency without operational reporting."},
+        {"level": 3, "signal": "Standard zoning-application disclosure + public hearing only; no data-center-specific information schedule.", "required_in_ordinance": "Generic disclosure typical of all SUP applications."},
+        {"level": 2, "signal": "Public hearing held but applicant disclosure limited; applicant can shield MW or water demand as 'proprietary.'", "required_in_ordinance": "Disclosure with proprietary exemptions."},
+        {"level": 1, "signal": "Administrative approval; no notice beyond statutory minimum.", "required_in_ordinance": "Statutory floor only."}
+      ]
+    },
+    {
+      "axis_id": "energy_efficiency_renewable",
+      "name": "Energy Efficiency + Renewable Energy Commitments",
+      "weight": 9,
+      "description": "Whether the ordinance requires the facility to meet a quantitative efficiency standard (PUE ≤ 1.1 per Sierra Club; LEED Gold; top-10% nationwide), commit to on-site or contracted renewable supply, capture waste heat where feasible, and accommodate microgrid retrofit (BESS, demand response, on-site generation). VACo/Loudoun white paper explicitly calls for site design to enable future microgrid elements.",
+      "citizen_relevance": "Determines whether the facility next door is genuinely state-of-the-art (matching what hyperscalers brag about in marketing) or a low-efficiency build that drives up your electric bill and your county's emissions.",
+      "sources": [
+        {"id": "sierra_local", "quote": "Virginia data centers should be in the top 10% nationwide for efficiency and water use. A data center should achieve a Power Usage Effectiveness (PUE) of 1.1 or lower. Require on-site microgrids powered by renewable energy for each building...to provide 50% of the electricity. Ensure a minimum of...LEED BD+C...Gold certification...achieving at least 16 of the 18 points. Thermal heat should be captured for beneficial reuse; releases into the atmosphere should be eliminated."},
+        {"id": "vaco_loudoun", "quote": "Consider waste heat recapture (district energy) to heat nearby buildings. Require accommodation in site design to enable future incorporation of microgrid elements (baseload power source, backup power source, BESS, demand response system, etc.). Incorporate Green Building Initiative 'Green Globe' ratings into buildings."},
+        {"id": "sierra_unconstrained", "quote": "Enact state energy performance requirements for data centers to ensure energy efficiency."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "PUE ≤ 1.2 binding via proffer or ordinance; LEED Gold or Green Globe certification required; on-site renewable or 24/7 carbon-free PPA commitment ≥50%; waste-heat reuse evaluated; microgrid-ready site design required.", "required_in_ordinance": "Quantitative PUE + certification + renewable commitment + microgrid-ready language."},
+        {"level": 4, "signal": "Quantitative PUE (~1.4) and either renewable commitment OR LEED certification required.", "required_in_ordinance": "PUE + one of (LEED, renewable)."},
+        {"level": 3, "signal": "PUE or efficiency 'goals' referenced without enforceable threshold.", "required_in_ordinance": "Aspirational efficiency language."},
+        {"level": 2, "signal": "Energy demand disclosed but no efficiency standard required.", "required_in_ordinance": "Disclosure-only."},
+        {"level": 1, "signal": "Ordinance silent on efficiency, renewable energy, microgrid readiness.", "required_in_ordinance": "No efficiency provisions."}
+      ]
+    },
+    {
+      "axis_id": "ratepayer_protection",
+      "name": "Ratepayer + Infrastructure-Cost Protection",
+      "weight": 9,
+      "description": "Whether the ordinance and local proffer practice require the data-center developer to fund all dedicated infrastructure (substation, transmission tap, water/wastewater extension) and prohibit cost socialization to residential ratepayers. SCC's PUR-2024-00046 created a Large-User Rate Class effective 2027-01-01; local ordinances can reinforce by requiring written utility confirmation that residential ratepayers will not subsidize the project.",
+      "citizen_relevance": "Determines whether your monthly electric bill goes up to pay for a private company's substation. Dominion's 2024 IRP projects residential bills will rise from $142.77 today to $315.25 in 2039 — largely driven by data-center load.",
+      "sources": [
+        {"id": "sierra_unconstrained", "quote": "Data centers must pay the cost of additional infrastructure required so that residential customers are not left holding the bag. Ensure Ratepayer Protection with an SCC-led analysis of the current structure and cost-allocation methods for new energy infrastructure. The SCC should develop a process to ensure that other ratepayers are not subsidizing the energy infrastructure needs of the data center industry. 62% of all planned transmission projects before 2031 service data centers, costing $2.4 billion, a burden that will fall on ratepayers' monthly electric bills."},
+        {"id": "sierra_local", "quote": "Water infrastructure costs should primarily be borne by the data center developer. Ratepayers are entitled to a transparent understanding of the true costs borne by public."},
+        {"id": "scc_pur_2024_00046", "quote": "VA SCC Order approving a Large-User Rate Class for data-center electricity customers >25 MW; effective January 1, 2027."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Ordinance requires written utility commitment of dedicated-infrastructure cost allocation to the data-center customer before approval; signed proffer for water/wastewater extension costs; reference to SCC PUR-2024-00046 GS-5 Large-User Rate Class compliance.", "required_in_ordinance": "Cost-allocation finding required at SUP/SE."},
+        {"level": 4, "signal": "Proffer practice requires developer to fund substation and water extension, even if not codified.", "required_in_ordinance": "Routine proffer language."},
+        {"level": 3, "signal": "Generic 'adequate public facilities' findings used; cost allocation not specifically addressed.", "required_in_ordinance": "APF boilerplate only."},
+        {"level": 2, "signal": "Cost socialization explicitly allowed via tariff-funded improvements.", "required_in_ordinance": "Permissive cost-socialization language."},
+        {"level": 1, "signal": "Ordinance silent on infrastructure cost allocation.", "required_in_ordinance": "No provisions."}
+      ]
+    },
+    {
+      "axis_id": "cumulative_impact",
+      "name": "Cumulative-Impact Analysis + Build-Out Study",
+      "weight": 6,
+      "description": "Whether the ordinance requires a county-wide or regional cumulative-impact study (energy, water, air, traffic, land) BEFORE approving applications past a threshold (Loudoun's 4.14 GW load is the cautionary tale). Sierra Club, JLARC, and the Prince William Sustainability Commission all call for pause/cap until cumulative effects are analyzed.",
+      "citizen_relevance": "Determines whether the 5th, 10th, or 50th data center gets approved without anyone checking what the cumulative noise, emissions, water draw, and grid impact will be — the way Loudoun discovered after the fact that PJM/Dominion couldn't keep up.",
+      "sources": [
+        {"id": "sierra_unconstrained", "quote": "Pause approvals on new data centers...until the county can (a) adequately analyze and manage cumulative impacts of data center development, including effects of additional data centers on the climate mitigation goal, and (b) the County can devise a method to condition approval of any additional data centers on binding commitments. The pollution emitted from diesel generators should be evaluated based on their cumulative impacts."},
+        {"id": "vaco_loudoun", "quote": "Loudoun power grid is oversubscribed and will likely worsen; PJM/Dominion's planned infrastructure buildout will not keep up with demand; confirmed by JLARC study. Halting new data center construction will slow but not solve our problem."},
+        {"id": "jlarc_2024", "quote": "Projected statewide energy demand from data centers will double by 2030, requiring 13+ GW of new generation."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Ordinance requires a county-wide build-out / cumulative-impact study covering energy, water, traffic, generator emissions, and lifecycle emissions before any new approval once a threshold (e.g., total countywide MW or sq ft) is crossed; study is updated periodically.", "required_in_ordinance": "Mandatory cumulative-impact threshold."},
+        {"level": 4, "signal": "Each individual application requires cumulative-context evidence (e.g., grid capacity letter, watershed letter); no county-wide study required.", "required_in_ordinance": "Project-level cumulative findings."},
+        {"level": 3, "signal": "Cumulative-impact discussion encouraged in staff reports but not required.", "required_in_ordinance": "Soft cumulative-impact language."},
+        {"level": 2, "signal": "Individual-project review only; cumulative context not addressed.", "required_in_ordinance": "Project-by-project."},
+        {"level": 1, "signal": "Ordinance silent on cumulative impacts.", "required_in_ordinance": "No provisions."}
+      ]
+    },
+    {
+      "axis_id": "decommissioning_bond",
+      "name": "Decommissioning Plan + Bond / Surety",
+      "weight": 5,
+      "description": "Whether the ordinance requires a decommissioning plan filed at approval and a posted financial surety (bond, letter of credit, escrow) sized to fully cover removal of buildings, equipment, and impervious surface plus land restoration. Sierra Club: 'data centers have no decommissioning requirements and will live on as a giant hulk of concrete long after its tech company occupants have decamped.'",
+      "citizen_relevance": "Determines whether your county is on the hook to tear down an empty data center if the operator goes bankrupt — or whether the operator has put up the money in advance.",
+      "sources": [
+        {"id": "sierra_local", "quote": "Decommissioning procedures and plans should be made available before approval."},
+        {"id": "sierra_unconstrained", "quote": "Data centers have no decommissioning requirements and will live on as a giant hulk of concrete long after its tech company occupants have decamped. Enact policies for decommissioning of data centers."}
+      ],
+      "criteria_evidence": [
+        {"level": 5, "signal": "Decommissioning plan with itemized cost estimate filed at approval; financial surety (bond, LOC, or escrow) posted at start of construction and indexed to inflation; trigger events for forfeiture defined (e.g., 24-month vacancy).", "required_in_ordinance": "Plan + financial surety + trigger conditions."},
+        {"level": 4, "signal": "Decommissioning plan required; surety amount specified but not indexed.", "required_in_ordinance": "Plan + flat bond."},
+        {"level": 3, "signal": "Decommissioning plan required without financial surety.", "required_in_ordinance": "Plan only."},
+        {"level": 2, "signal": "Decommissioning addressed only in zoning narrative or proffer template, not codified.", "required_in_ordinance": "Soft language."},
+        {"level": 1, "signal": "Ordinance silent on decommissioning.", "required_in_ordinance": "No provisions."}
+      ]
+    }
+  ]
+}

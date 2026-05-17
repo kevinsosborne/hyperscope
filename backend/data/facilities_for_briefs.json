@@ -1,0 +1,705 @@
+[
+  {
+    "id": 124,
+    "name": "Amazon Fauquier (proposed)",
+    "county": "Fauquier",
+    "operator": "Amazon Web Services",
+    "mw": 80.0,
+    "year": 2026,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "tax",
+        "speaker": "Spencer Sneakert: resident, Protect Fauquier",
+        "quote": "This will be done under the guise of eminent domain even though it's really only to serve amazon; it's paid for by rate increases by the way from all Virginia rate payers meaning anyone who uses power in the state of Virginia.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "other",
+        "speaker": "Unidentified resident",
+        "quote": "It will never be the same as we know it. Virginia is the last station before heaven. Let's keep it that way.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Amy Trotto: resident, Citizens for Fauquier County",
+        "quote": "None of the desired uses and opportunities planned for this property will be possible if town council approves Amazon's data center compound application.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "noise",
+        "speaker": "Amy Trotto: resident, Citizens for Fauquier County",
+        "quote": "Noise is a significant factor and although required and requested amazon has failed to provide a noise abatement study to determine the sound level and distance it travels and impacts of the noise generators again not requiring this as a bad precedent low bar and it appears to be protecting amazon and not the health safety and welfare of the citizens.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Spencer Sneakert: resident, Protect Fauquier",
+        "quote": "Transmission lines decrease property values and enjoyment of property; the national association of realtors says power lines have been proven to lower property values by as much as 40 percent.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "tax",
+        "speaker": "Spencer Sneakert: resident, Protect Fauquier",
+        "quote": "It all comes at our cost for the benefit of amazon; in the Haymarket case they referred to this as Amazon's private extension cord and I believe it's very much the same thing here.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "tax",
+        "speaker": "Spencer Sneakert: resident, Protect Fauquier",
+        "quote": "Loudoun recently faced a 60 million dollar data center tax shortfall that they planned for in their budget... because what was expected of these data centers to be paying in taxes was not what they thought.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Julie Bolthouse: land-use director, Piedmont Environmental Council",
+        "quote": "The question that we're raising and that we're concerned about is is this going to be the next cluster, is Warrenton going to be a cluster of data centers, because it's not far-fetched to think that the industrial development that the town has proposed in their letter is possibly more data centers.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Robert Duvall, resident/actor",
+        "quote": "As an actor, I have the privilege to play many roles over the years when my work has taken me all over the world, but I have always returned to Fauquier County, Virginia with a sense of relief that comes from my appreciation for all that makes this place special. The remarkable outpouring of opposition to this proposal indicates that the vast majority of town and county residents agree that this is a bad use of this site.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "transparency",
+        "speaker": "Amy Trotto: resident, Citizens for Fauquier County",
+        "quote": "We find amazon's application to be wholly inadequate and incomplete and contend that it should not have been forwarded to the planning commission for review but rather should it return to the applicant to get gather the documents that are necessary for the proper evaluation.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "land-use",
+        "speaker": "Amy Trotto: resident, Citizens for Fauquier County",
+        "quote": "The amazon's data center compound is not compatible with our shopping centers and residential neighborhoods and certainly won't work to preserve and revitalize them as is intended under planned warranty in 2040.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "water",
+        "speaker": "Amy Trotto: resident, Citizens for Fauquier County",
+        "quote": "Not only are we concerned about the water and other utility impacts but also that amazon is not taking the town's permitting process seriously data centers are serious business and the poor precedent that this sets and low bar for future applications is also a concern.",
+        "sentiment": -0.8
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "AWS Ashburn AVA12",
+    "county": "Loudoun",
+    "operator": "Amazon Web Services",
+    "mw": 96.0,
+    "year": 2023,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "other",
+        "speaker": "Natalie Pen, Resident",
+        "quote": "The data center industry is inherently unsustainable data center approval business as usual must stop accordingly.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "land-use",
+        "speaker": "Tia Mann, Piedmont Environmental Council",
+        "quote": "Re-zonings and special exceptions like this one which double and triple the size of these byright campuses are very much within our legal rights to refuse for the good of all Loudon residents and all citizens depending on an environmentally sustainable future we ask you to stop approving these non- byright additions these legislative applications that is what we mean by a pause a pause to the supersizing of these energy Giants.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "power",
+        "speaker": "John Lovegrove, Loudoun's Future",
+        "quote": "I don't understand why you're not considering power that's a utility that's one of the things we're supposed to be considering if your lawyer is telling you you shouldn't be considering new power you need a new lawyer because that is what we are dealing with here we don't have enough power we're going to have to bring it in on transmission lines from Dirty coal plants in West Virginia carbon impact is going to be huge and we continue to do this it it boggles my mind I don't understand it and I guess I never will.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "power",
+        "speaker": "Morris Meyer, Loudoun County Environmental Commission",
+        "quote": "We are at the risk of blown brown outs and blackouts and if we approve this data center we will be forced uh to have the DQ variants and run diesel generation in summer Peaks and winter Peaks.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "power",
+        "speaker": "Liz Lee, Resident",
+        "quote": "The long-term unforeseen issues of temperature spikes cooling facilities power outages and brownouts are going to be very real ongoing challenges for all of us we simply can't even power the existing data centers we have now much less those that are planned over the next several years due to the new AI Technologies due to the unimaginable and completely unsustainable power needed for these data centers.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "power",
+        "speaker": "Miss Cronin, Supervisor",
+        "quote": "The benefits do not outweigh the damages um this data center will provide greater stress on the grid uh the transm and it'll have transmission lines along the Goose Creek um all the transmission lines feed into the same grid to say that this data center won't impact the grid is ridiculous it impacts the entire grid.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "land-use",
+        "speaker": "John Benedict, Resident",
+        "quote": "We can't keep making data centers bigger this uh this site is just not appropriate for a data center of this size and indeed we need to we need to take a serious look at how big is to big uh for for Lowden.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Mary Turac, Resident",
+        "quote": "We know the cumulative impacts of data centers in terms of neighborhood intrusion noise water usage rising land values as the data center industry gobbles up acreage at astronomical prices and requires an astronomical demand for surgery or for energy the threat of huge ugly transmission lines and substations ruining our rural areas and neighborhoods is real and a direct result of data centered demand.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Patricia Stum, Resident",
+        "quote": "The size and the scale of the expanded um campus is is not fitting with our community and our vision for the community uh it will have tooo many negative impacts on both the all of the quality of life issues that you're going to hear about tonight um and many many more.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Robert Pollard, Resident, Data Center Work Group",
+        "quote": "The biggest shock of all has been the Relentless expansion of data centers themselves it's out of control.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Robert Pollard, Resident, Data Center Work Group",
+        "quote": "It's your job to tally up the damage to the landscape the environment climate quality of life more and more power lines Rising costs of land overdependence on one industry and fiscal risk each time you approve another specs or resoning there is more encroachment on in on residential areas and more demand for power and it never ends.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "health",
+        "speaker": "Natalie Pen, Resident",
+        "quote": "The solution was to allow ladden data centers to violate air permits and operate 24/7 on highly polluting diesel backup generators protect ladden and pause data center approvals.",
+        "sentiment": -0.9
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Digital Realty ACC7 Ashburn",
+    "county": "Loudoun",
+    "operator": "Digital Realty",
+    "mw": 86.0,
+    "year": 2017,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "other",
+        "speaker": "Julie Bolthouse, Senior Land Use Field Representative, PEC",
+        "quote": "Virginia cannot continue down this path though, like this this is not a sustainable path. This is a tragedy of the commons, it's it's very clear looking at these numbers that it's out of control.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "land-use",
+        "speaker": "Julie Bolthouse, Senior Land Use Field Representative, PEC",
+        "quote": "If we continue to approve all of these Data Center buildings there will be a time when there won't be a park, there won't be a riparian buffer, there won't be a Road Corridor that's wide enough to allow for a transmission line and our utility has an obligation to serve and at that point they might actually have to start taking houses.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "tax",
+        "speaker": "Narrator (PEC Video)",
+        "quote": "The explosive growth of this industry is bringing massive costs and risks that will fall on the people and environment of the state and region as a whole. We need to start taking account of these hidden costs and stop subsidizing the infrastructure needs of the biggest corporations in the world.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Narrator (PEC Video)",
+        "quote": "This explosive growth is threatening to derail our efforts to meet critical climate goals, maintain reliable and affordable power, protect air and water quality, and State national parks and to conserve land.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "power",
+        "speaker": "Narrator (PEC Video)",
+        "quote": "This increased demand is not going to be filled with renewable energy, it's in fact going to be built with natural gas facilities. So rather than taking natural gas offline and coal offline to reach our renewable energy goals by 2050, what we're seeing now is Dominion is now talking about opening a new plant in Chesterfield for example and increasing amounts of projects that are really counterintuitive in terms of climate change and in terms of Virginia reaching its clean energy goals.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "tax",
+        "speaker": "Narrator (PEC Video)",
+        "quote": "Upgrades to the electrical grid namely transmission lines, substations, and generation facilities are not paid for by the specific company that requires the upgrade, but instead by all Dominion rate payers. That's you, me, our neighbors.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "tax",
+        "speaker": "Narrator (PEC Video)",
+        "quote": "We are giving a direct subsidy to multi-billion dollar companies like Amazon, Google, Meta, Microsoft and Apple. I don't know about you, but that doesn't really feel fair.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Narrator (PEC Video)",
+        "quote": "We're sacrificing our air quality, our water quality, our recreational facilities and we're also building the infrastructure that they need to support their industries on our back. We're giving all of this to them even though they're the richest corporations in the world.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "power",
+        "speaker": "Julie Bolthouse, Senior Land Use Field Representative, PEC",
+        "quote": "First Energy announced that they would be abandoning their 2030 climate goals and they would be keeping Fort Martin...and the Harrison Coal Fired power plants in West Virginia online until 2035 and 2040 respectively. And the reasoning for that delay is resource adequacy concerns, and if you follow that language back...it is directly tied to the power needs of Northern Virginia of data center alley.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Michael Myers, Executive Director, Lowden Wildlife Conservancy",
+        "quote": "These green spaces that we have left are just getting carved up by this collateral infrastructure needed by these data centers.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Michael Myers, Executive Director, Lowden Wildlife Conservancy",
+        "quote": "This is impacting our green space at alarming rate and that doesn't even take into account the physical land that that data centers need to be built, these are just collateral impacts of the cumulative impacts of all this happening.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Julie Bolthouse, Senior Land Use Field Representative, PEC",
+        "quote": "Why can't we have a nice place to live? I mean isn't that what economic development was supposed to be coming to Lowden County for, was to enhance the quality of life and make it better, so we shouldn't allow it to destroy all the things that that we treasure.",
+        "sentiment": -0.9
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Equinix DC1 Vienna",
+    "county": "Fairfax",
+    "operator": "Equinix",
+    "mw": 12.0,
+    "year": 2001,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "other",
+        "speaker": "Renee Griby, environmental advocate",
+        "quote": "Ordinances can include things like Energy Efficiency, sodium discharge, and air quality impacts, but they are part of the special exception, so it could be an option theoretically that there is not by-right data center development so that there is more control over this really unique land use which has massive energy needs over I think any other land use we have in the county, potentially really severe water impacts in terms of potentially withdrawal and discharge.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "viewshed",
+        "speaker": "Candace, resident",
+        "quote": "The diagram to scale or not to scale, it was very disturbing at how close that data center is to someone's home. I know that there is an issue with a neighborhood, a proposed data center that's less than 500 feet behind someone's home and that's quite disturbing to have that large capacity of a building being built or restructured to house a data center that's that close.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Candace, resident",
+        "quote": "There's a stream like in which again, when you're saying there's environmental issues that you guys cannot control, the waste going into that stream that animals and the environment needs for the ecosystem, totally, it's just a lot.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "viewshed",
+        "speaker": "Candace, resident",
+        "quote": "Is there a way to stop a Data Center and or substation from being constructed directly behind our homes?",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Renee Griby, environmental advocate",
+        "quote": "It's interesting to say things like, 'why would a data center be treated differently?' In so many things, like potentially water usage and certainly energy usage, there's a massive difference and yet you're saying we can't regulate that either. So it's really a challenge to hear that data centers are so different from typical uses and yet it doesn't sound like there's anything we can do if they're by-right.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "other",
+        "speaker": "Renee Griby, environmental advocate",
+        "quote": "If we want more than just noise and visual, which are two absolutely incredibly important things when you're the one being impacted, we're all being impacted by all the other impacts that are happening. They're not felt by one person, they're felt by all of us and those are big important things as we try to reach our CAB goals, our climate goals.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "viewshed",
+        "speaker": "Mark, resident",
+        "quote": "He'd like for someone to comment on the light pollution since data centers require 24/7 security which includes light. There are major health concerns associated with a data center right by a house, especially at 200 feet.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "viewshed",
+        "speaker": "Candace, resident",
+        "quote": "I'm not sure how many people would like or prefer a data center right behind or next to their homes, or would they purchase a home knowing a data center is or will be built right next to the neighborhood they want to buy in. And how much power or electricity are data centers using?",
+        "sentiment": -0.8
+      },
+      {
+        "category": "other",
+        "speaker": "Cynthia, resident",
+        "quote": "Chairman McKay held up these proffers as an example of how through the special exception process we can mitigate impacts. Considering the list of things I'm hearing that we cannot as a county mitigate upfront with by-right data centers, I was curious if the data center group here has thought about reviewing this set of proffers to see if there's anything else we may have missed in terms of things we can actually mitigate.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "other",
+        "speaker": "Renee Griby, environmental advocate",
+        "quote": "When you have something that's by right and you're looking at impervious surface, there are requirements to improve the storm water runoff. But it is typically the worst-case scenario, the worst amount of improvement that you get when you build on a place that has high impervious surface. The requirements are very low, you don't have to improve the site very much.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "other",
+        "speaker": "Candace, resident",
+        "quote": "Is there a way we can get the county to make sure that all data centers larger than 80,000 square feet, massive data centers, must be approved through special exception, especially in I5?",
+        "sentiment": -0.7
+      },
+      {
+        "category": "other",
+        "speaker": "Cynthia, resident",
+        "quote": "Is there any type of requirement that they provide how much diesel or hazardous toxic fluids or fuels that they would be storing on site? Is that a requirement and if it is, is it part of the application phase or the site plan phase or what?",
+        "sentiment": -0.7
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "AWS Manassas (PW Digital Gateway North)",
+    "county": "Prince William",
+    "operator": "Amazon Web Services",
+    "mw": 180.0,
+    "year": 2024,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "land-use",
+        "speaker": "Resident",
+        "quote": "Who wants to live by a warehouse? Who wants to live by a data center? The adverse impacts are terrible.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "other",
+        "speaker": "Resident",
+        "quote": "I'm here, up here fighting for you to protect the value of my home, support my neighbors, and for you all to show that you care about my family's livelihood and safety. It is ridiculous.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "transparency",
+        "speaker": "Resident",
+        "quote": "They need a fix, that they need to start protecting our communities and stop lining their own pockets.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "water",
+        "speaker": "Ashley Studholm, Environmental Advocate",
+        "quote": "The initiation of the CPA for Holy Square would signal the further erosion of these protections. It's important to note that the Aquan Reservoir watershed is already one of the most urbanized drinking water watersheds in the county, despite current regulatory controls, pollutants such as salt are a growing concern.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "water",
+        "speaker": "Ashley Studholm, Environmental Advocate",
+        "quote": "The approval of the Prince William Digital Gateway expands industrialization of the watershed, the adoption of the updated comprehensive plan increases development pressure at the headwaters, and the number of data centers slated to be built while questions surrounding water usage impacts to our groundwater and surface water remain.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "land-use",
+        "speaker": "Ashley Studholm, Environmental Advocate",
+        "quote": "Even with the overlay we've seen a piecemeal approach to developing this industry here in the county, and we need to consider the cumulative impacts of data center growth on our communities, climate, natural resources and design an effective policy accordingly.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "transparency",
+        "speaker": "Ashley Studholm, Environmental Advocate",
+        "quote": "A significant portion of these approved data centers are outside the overlay leading to questions surrounding the efficacy of this policy and achieving needed transparency and guard rails.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "AWS Manassas Tract South (PW Digital Gateway)",
+    "county": "Prince William",
+    "operator": "Amazon Web Services",
+    "mw": 240.0,
+    "year": 2025,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "noise",
+        "speaker": "David Duncan, President of the American Battlefield Trust",
+        "quote": "37 buildings that are envisioned some 60 to 100 feet high all of them with scores of air conditioning compressors on their roofs generating noise, using power, using water 24 hours a day and we believe detrimentally impacting this very very important cultural resource here the battlefield at Manassas.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "transparency",
+        "speaker": "Chap Peterson, Virginia attorney, former Virginia State Senator",
+        "quote": "We have filed suit to stop this development. The basis for our suit is not just the fact that the project is a bad land use idea but also the fact that the Prince William County Board of Supervisors violated many of their own state and local ordinances when they rushed to get this project done.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "transparency",
+        "speaker": "Chap Peterson, Virginia attorney, former Virginia State Senator",
+        "quote": "In fact they approved it at the final public Hearing in December and in doing so they violated multiple County ordinances as well as state laws regarding notice, the requirement to get a special use permit, the requirement to actually delineate the zones and the substations and all the power facilities and basically just in general they cut corners.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "David Duncan, President of the American Battlefield Trust",
+        "quote": "Most important to us today is Chap is our lawyer and Chap is helping us and some local landowners here take on the development that would really impact the landscape that you see behind me in very detrimental ways and that is the Prince William Digital Gateway that has been proposed.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "transparency",
+        "speaker": "Chap Peterson, Virginia attorney, former Virginia State Senator",
+        "quote": "And they did rush to get it done because the voters had turned some of them out frankly in disgust at what had happened and in the elections in 2023 certain incumbents were not reelected and as a result they rushed to get this project approved before they lost their office on December 31st.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "land-use",
+        "speaker": "David Duncan, President of the American Battlefield Trust",
+        "quote": "The data center development that is envisioned for the land behind us would be without a doubt the largest data center development not just in Prince William County Virginia not just in the Commonwealth of Virginia not just in the United States would be the largest data center development on planet Earth sprawling over what's envisioned to be something near 1,700 acres which is about a third of the size of this existing Manassas Battlefield Park.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "David Duncan, President of the American Battlefield Trust",
+        "quote": "We as an organization the American Battlefield Trust we are not anti-development we're not even anti-data center if the citizens of Prince William County and other counties want to bring these entities into their county for revenue sources or whatever reasons that's completely up to them but there are appropriate places for these types of development and literally adjacent to a threatened National Park which Manassas actually is.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Digital Realty Chantilly",
+    "county": "Fairfax",
+    "operator": "Digital Realty",
+    "mw": 36.0,
+    "year": 2012,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "land-use",
+        "speaker": "Unnamed resident",
+        "quote": "I don't have a data center being built next to yes, but if I did I'd want stronger protections.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Unnamed Supervisor",
+        "quote": "We want to put in place protections for data centers in Fairfax County and not repeat the challenges that have been faced in neighboring Prince William and Loudoun.",
+        "sentiment": -0.6
+      },
+      {
+        "category": "land-use",
+        "speaker": "Chair McKay, Supervisor",
+        "quote": "we as in Fairfax County want data centers but want them in the right place and want to protect neighborhoods.",
+        "sentiment": -0.5
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      },
+      {
+        "category": "land-use",
+        "speaker": "Unnamed resident",
+        "quote": "I think we need data centers in Fairfax County. But I think it's a good idea to have them regulated.",
+        "sentiment": -0.4
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Amazon Spotsylvania DC1",
+    "county": "Spotsylvania",
+    "operator": "Amazon Web Services",
+    "mw": 80.0,
+    "year": 2024,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "land-use",
+        "speaker": "Meeting Analyst",
+        "quote": "others however see it as a direct assault on the County's historic and Rural character The county steeped in Civil War history Finds Its hallowed grounds and Serene landscapes under the looming threat of industrialization",
+        "sentiment": -0.9
+      },
+      {
+        "category": "viewshed",
+        "speaker": "Meeting Analyst",
+        "quote": "the debate intensifies as residents grapple with the prospect of living in the shadows of massive data structures potentially impacting their pastoral views and property values",
+        "sentiment": -0.8
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "viewshed",
+        "speaker": "Meeting Analyst",
+        "quote": "but at what cost as more land is Coveted for data center expansion the County's rustic charm symbolized by its farms and wineries stands at the brink of a digital eclipse",
+        "sentiment": -0.7
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Digital Realty ACC11 Ashburn",
+    "county": "Loudoun",
+    "operator": "Digital Realty",
+    "mw": 125.0,
+    "year": 2024,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "power",
+        "speaker": "Critics (community members)",
+        "quote": "We can power the data centers we have now and to change the zoning on the land to increase the amount of data center in this particular application seems irresponsible.",
+        "sentiment": -0.9
+      },
+      {
+        "category": "power",
+        "speaker": "Critics (community members)",
+        "quote": "Critics say because Loudoun County already has more than 30 million square feet of operational data centers and others in the works, adding more data centers is not a good call as it relates to power and the grid.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Microsoft Boydton DC1",
+    "county": "Mecklenburg",
+    "operator": "Microsoft",
+    "mw": 200.0,
+    "year": 2010,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "noise",
+        "speaker": "Resident",
+        "quote": "'The fans are very loud and they sound like jet engines and they go 24/7. We don't need all of these data centers 100 ft from our homes and businesses around schools affecting the lives of men women and children without our permission.'",
+        "sentiment": -0.9
+      },
+      {
+        "category": "land-use",
+        "speaker": "Ian Lovejoy, Virginia State Delegate",
+        "quote": "'particularly in my district anywhere means next to houses it means next to elementary schools it means next to parks.'",
+        "sentiment": -0.8
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "QTS Ashburn DC1",
+    "county": "Loudoun",
+    "operator": "QTS",
+    "mw": 152.0,
+    "year": 2019,
+    "utility": "Dominion Energy",
+    "top_concerns": [
+      {
+        "category": "power",
+        "speaker": "Supervisor Mike Turner",
+        "quote": "The downside is they have a voracious appetite for energy. And as a supervisor, I've got obligation to protect the quality of life of all of my constituents and all of the residents of Loudoun County. As long as the power grid in Loudoun County is constrained, I'm going to find it very difficult to vote in favor of any new data centers in Loudoun County.",
+        "sentiment": -1.0
+      },
+      {
+        "category": "noise",
+        "speaker": "Resident, Locust Grove HOA",
+        "quote": "Diesel generator testing on weekend mornings is unacceptable.",
+        "sentiment": -0.8
+      },
+      {
+        "category": "water",
+        "speaker": "Resident, Supervisor District 3",
+        "quote": "We have not been given clear answers on the water consumption per megawatt-hour.",
+        "sentiment": -0.7
+      },
+      {
+        "category": "land-use",
+        "speaker": "Planning Commissioner",
+        "quote": "The proposed setback of 75 feet is half what we required last year for the smaller campus.",
+        "sentiment": -0.5
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "_description": "Authoritative county meeting-video + agenda archive endpoints. Use these URLs when scraping for sentiment / minutes / agenda PDFs.",
+  "Loudoun": {
+    "official_page": "https://www.loudoun.gov/2203/Meeting-Videos",
+    "granicus_publisher": "https://loudoun.granicus.com/ViewPublisher.php?view_id=92",
+    "granicus_view_id": 92,
+    "youtube_channel": "https://www.youtube.com/user/loudouncountyva",
+    "agenda_viewer_pattern": "https://loudoun.granicus.com/AgendaViewer.php?view_id=92&event_id={EVENT_ID}",
+    "agenda_viewer_clip_pattern": "https://loudoun.granicus.com/AgendaViewer.php?view_id=92&clip_id={CLIP_ID}",
+    "notes": "Previous handoff doc said view_id=68 — that was incorrect; corrected to 92 as of 2026-05-16."
+  },
+  "Prince William": {
+    "official_page": "https://www.pwcva.gov/department/board-county-supervisors/live-video-briefs-archives",
+    "granicus_publisher": "https://pwcgov.granicus.com/ViewPublisher.php?view_id=23",
+    "granicus_view_id": 23,
+    "granicus_rss_agendas": "https://pwcgov.granicus.com/ViewPublisherRSS.php?view_id=23&mode=agendas",
+    "granicus_rss_minutes": "https://pwcgov.granicus.com/ViewPublisherRSS.php?view_id=23&mode=minutes",
+    "youtube_channel": "https://www.youtube.com/channel/UC3imja0b18Gwy3zmz6MzNPA/videos",
+    "agenda_viewer_pattern": "https://pwcgov.granicus.com/AgendaViewer.php?view_id=23&event_id={EVENT_ID}",
+    "agenda_viewer_clip_pattern": "https://pwcgov.granicus.com/AgendaViewer.php?view_id=23&clip_id={CLIP_ID}",
+    "notes": "RSS feed is the cleanest scrape target — returns event_id + clip_id + pubDate per meeting. Use mode=agendas to enumerate agendas, mode=minutes to enumerate ratified minutes."
+  }
+}
